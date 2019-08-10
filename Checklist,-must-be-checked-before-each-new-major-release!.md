@@ -10,5 +10,6 @@
 
 ## Settings
 
+* Brightness > It should be 16 steps instead of 5
 * Exam mode > The LED should be blue
 * About > You should see "Epsilon version" and "LavaOS version"
