@@ -7,6 +7,7 @@
 ### Calculation
 
 * (x+2)² should return x²+4.x+4 (and undef)
+* Toolbox > Chemistry > Molar masses (1,2...) and (A,B...) > 120 molar masses by list (all sorted)
 
 ### Settings
 
