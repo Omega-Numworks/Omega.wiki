@@ -4,6 +4,6 @@
 * [1.1] Blue Led in exam mode. Now, teachers can know when a student uses LavaOS.
 * [1.2] 'Lava OS' instead of 'APPLICATIONS' at the top of the home screen.
 * [1.3] Increase Brightness steps (from 5 to 16)
+* [1.4] Chemistry constants (120 molar masses!)
 
-### In development (dev branch)
-* [1.4] Chemistry and physics constants (including molar masses!)
+<!--### In development (dev branch)-->
