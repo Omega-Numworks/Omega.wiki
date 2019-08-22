@@ -6,5 +6,6 @@
 * [1.2] 'Lava OS' instead of 'APPLICATIONS' at the top of the home screen.
 * [1.3] Increase Brightness steps (from 5 to 16).
 * [1.4] Chemistry constants sorted by atomic number or in alphabetical order (120 molar masses!).
+* [1.5] Change Led color in settings (white/green/blue/yellow)
 
 <!--### In development (dev branch)-->
