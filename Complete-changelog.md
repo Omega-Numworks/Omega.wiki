@@ -7,5 +7,6 @@
 * [1.3] Increase Brightness steps (from 5 to 16).
 * [1.4] Chemistry constants sorted by atomic number or in alphabetical order (120 molar masses!).
 * [1.5] Change Led color in settings (white/green/blue/yellow)
+* [1.6] Lava OS version tag (public/dev) in settings > about
 
 <!--### In development (dev branch)-->
