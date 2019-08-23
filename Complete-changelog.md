@@ -8,5 +8,6 @@
 * [1.4] Chemistry constants sorted by atomic number or in alphabetical order (120 molar masses!).
 * [1.5] Change Led color in settings (white/green/blue/yellow)
 * [1.6] Lava OS version tag (public/dev) in settings > about
+* [1.7] Lava OS Contributors in settings
 
 <!--### In development (dev branch)-->
