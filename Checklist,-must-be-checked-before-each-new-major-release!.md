@@ -16,3 +16,4 @@
 * Exam mode > The LED shouldn't be red
 * About > You should see "Epsilon version" and "LavaOS version"
 * About > EXE on "Epsilon version" should display "public" or "dev"
+* Contributors > A list of all Lava OS contributors
