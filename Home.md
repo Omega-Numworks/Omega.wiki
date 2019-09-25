@@ -1,1 +1,1 @@
-Welcome to the LavaOS wiki!
+Welcome to the Omega wiki!
