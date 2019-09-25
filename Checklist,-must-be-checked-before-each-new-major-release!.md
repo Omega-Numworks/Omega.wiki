@@ -2,7 +2,7 @@
 
 ### Home
 
-* At the top of the screen should be written "LAVA OS"
+* At the top of the screen should be written "OMEGA"
 
 ### Calculation
 
@@ -14,6 +14,6 @@
 * Brightness > It should be 16 steps instead of 5
 * LED Color > 4 different colors
 * Exam mode > The LED shouldn't be red
-* About > You should see "Epsilon version" and "LavaOS version"
+* About > You should see "Epsilon version" and "Omega version"
 * About > EXE on "Epsilon version" should display "public" or "dev"
-* Contributors > A list of all Lava OS contributors
+* Contributors > A list of all Omega contributors
