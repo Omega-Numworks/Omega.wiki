@@ -9,5 +9,6 @@
 * [1.5] Change Led color in settings (white/green/blue/yellow)
 * [1.6] Lava OS version tag (public/dev) in settings > about
 * [1.7] Lava OS Contributors in settings
+* [1.8] Lava OS becomes Omega!
 
 <!--### In development (dev branch)-->
