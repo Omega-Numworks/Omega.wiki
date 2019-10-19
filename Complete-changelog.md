@@ -10,5 +10,8 @@
 * [1.6] Lava OS version tag (public/dev) in settings > about
 * [1.7] Lava OS Contributors in settings
 * [1.8] Lava OS becomes Omega!
+* [1.8] Update contributors
+* [1.8] Fix German translations
+
 
 <!--### In development (dev branch)-->
