@@ -1,5 +1,8 @@
 ## Checklist
 
+### RPN
+* New RPN app!
+
 ### Home
 
 * At the top of the screen should be written "OMEGA"
