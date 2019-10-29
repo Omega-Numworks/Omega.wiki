@@ -13,6 +13,6 @@
 * [1.8.1] Update contributors
 * [1.8.2] Fix German translations
 * [1.9.0] Epsilon updated to 12.0.0
-* [1.9.1] Chemical constants merged to "shared" files
+* [1.9.1] Fixed: chemical constants duplications (code side)
 
 <!--### In development (dev branch)-->
