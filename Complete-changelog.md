@@ -14,5 +14,7 @@
 * [1.8.2] Fix German translations
 * [1.9.0] Epsilon updated to 12.0.0
 * [1.9.1] Fixed: chemical constants duplications (code side)
+* [1.10.0] New RPN app!
+* [1.10.1] Update contributors
 
 <!--### In development (dev branch)-->
