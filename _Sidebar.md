@@ -1,3 +1,5 @@
+- [Welcome!](https://github.com/Omega-Numworks/Omega/wiki/Welcome!)
+
 **Getting started**
 - [Installation](https://github.com/Omega-Numworks/Omega/wiki/Installation)
 - [Features](https://github.com/Omega-Numworks/Omega/wiki/Features)
