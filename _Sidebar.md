@@ -11,6 +11,6 @@
 - [Complete changelog](https://github.com/Omega-Numworks/Omega/wiki/Complete-changelog)
 
 **Related repositories**
-- [Omega CLI Installer](https://github.com/Omega-Numworks/Omega-CLI-Installer)
-- [Omega WEB Installer](https://github.com/Omega-Numworks/Omega-WEB-Installer)
+- [Omega CLI Installer `BETA`](https://github.com/Omega-Numworks/Omega-CLI-Installer)
+- [Omega WEB Installer `BETA`](https://github.com/Omega-Numworks/Omega-WEB-Installer)
 - [Omega RPN](https://github.com/Omega-Numworks/Omega-RPN)
