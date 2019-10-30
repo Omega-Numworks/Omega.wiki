@@ -8,6 +8,7 @@ make: *** No rules to make « apps/rpn/Makefile ». Stop.
 ```
 
 **Fix**
+
 You forgot the `--recursive` tag during clone. Execute the following command:
 ```
 git submodule update --init --recursive
