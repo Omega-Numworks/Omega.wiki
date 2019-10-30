@@ -35,7 +35,7 @@ sudo pip install omega-cli
 sudo omega-cli
 ```
 
-## With Omega WEB Installer `BETA`
+## With Omega WEB Installer `BETA` `Build outdated`
 
 [Click here and follow the steps!](https://omega-numworks.github.io/Omega-WEB-Installer/n0100/)
 
