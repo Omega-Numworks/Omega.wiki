@@ -13,8 +13,10 @@
 * [1.8.1] Update contributors
 * [1.8.2] Fix German translations
 * [1.9.0] Epsilon updated to 12.0.0
-* [1.9.1] Fixed: chemical constants duplications (code side)
+* [1.9.1] Fixed: chemical constants duplication (code side)
 * [1.10.0] New RPN app!
 * [1.10.1] Update contributors
+* [1.10.2] Fixed: contributors duplication (code side)
+* [1.10.3] 32 KB Python heap instead of a 16 KB
 
 <!--### In development (dev branch)-->
