@@ -1,5 +1,7 @@
 ## Manually
 
+![Up-to-date](https://img.shields.io/badge/Omega%20version-Lastest-green?style=for-the-badge&logo=git)
+
 First of all, follow **step 1** [here](https://www.numworks.com/resources/engineering/software/build/). Then:
 
 * For **n0100**:
@@ -11,8 +13,6 @@ make MODEL=n0100
 make MODEL=n0100 app_flash
 make MODEL=n0100 epsilon_flash
 ```
-
-<!-- Alternatively, you can use [Omega Installer](https://github.com/Omega-Numworks/installer) `BETA` -->
 
 * For **n0110**:
 ```
@@ -28,6 +28,8 @@ Important: Don't forget the `--recursive` tag, because Omega relies on submodule
 
 ## With Omega CLI Installer `BETA`
 
+![Up-to-date](https://img.shields.io/badge/Omega%20version-Lastest-green?style=for-the-badge&logo=git)
+
 First of all, follow **step 1** [here](https://www.numworks.com/resources/engineering/software/build/). Then:
 
 ```
@@ -35,7 +37,9 @@ sudo pip install omega-cli
 sudo omega-cli
 ```
 
-## With Omega WEB Installer `BETA` `Build outdated`
+## With Omega WEB Installer `BETA`
+
+![Outdated](https://img.shields.io/badge/Omega%20version-Outdated%20(1.8)-orange?style=for-the-badge&logo=git)
 
 [Click here and follow the steps!](https://omega-numworks.github.io/Omega-WEB-Installer/n0100/)
 
