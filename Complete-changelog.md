@@ -18,5 +18,7 @@
 * [1.10.1] Update contributors
 * [1.10.2] Fixed: contributors duplication (code side)
 * [1.10.3] 32 KB Python heap instead of a 16 KB
+* [1.10.4] Fix child display in settings
+* [1.11.0] Physics constants
 
 <!--### In development (dev branch)-->
