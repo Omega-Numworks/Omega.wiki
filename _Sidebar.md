@@ -15,3 +15,4 @@
 - [Omega CLI Installer `BETA`](https://github.com/Omega-Numworks/Omega-CLI-Installer)
 - [Omega WEB Installer `BETA`](https://github.com/Omega-Numworks/Omega-WEB-Installer)
 - [Omega RPN](https://github.com/Omega-Numworks/Omega-RPN)
+- [Omega Atom](https://github.com/Omega-Numworks/Omega-Atom)
