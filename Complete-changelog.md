@@ -20,7 +20,8 @@
 * [1.10.3] 32 KB Python heap instead of a 16 KB
 * [1.10.4] Fix child display in settings
 * [1.11.0] Physics constants
-* [1.11.1] get_keys() on Python!
 * [1.12.0] A periodic table app
+* [1.12.1] get_keys() on Python!
+* [1.12.2] Fixed warnings during compilation
 
 <!--### In development (dev branch)-->
