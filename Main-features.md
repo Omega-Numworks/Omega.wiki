@@ -32,7 +32,7 @@
 
 ![Username](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/username.png)
 
-Note: your name cannot be changed until you reinstall Omega
+Note: your name cannot be changed until you reinstall Omega. To change it, use `USERNAME='Your name' during installation. See https://github.com/Omega-Numworks/Omega/wiki/Installation
 
 ## More steps for brightness (16 instead of 5)
 
