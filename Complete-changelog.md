@@ -27,5 +27,7 @@
 * [1.13.0] Accessibility settings
 * [1.13.1] Accessibility translations
 * [1.13.2] Module time in toolbox
+* [1.13.3] Add command-line arguments support
+* [1.13.4] Add `USERNAME=` tag during `make`
 
 <!--### In development (dev branch)-->
