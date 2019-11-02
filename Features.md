@@ -10,6 +10,10 @@
 
 ![Atom](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/atom.png)
 
+## Accessibility settings
+
+![Invert colors](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/accessibility-invert.png)
+
 ## get_keys()
 ## Molar masses (chemistry)
 
