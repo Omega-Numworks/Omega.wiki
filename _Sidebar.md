@@ -2,7 +2,7 @@
 
 **Getting started**
 - [Installation](https://github.com/Omega-Numworks/Omega/wiki/Installation)
-- [Features](https://github.com/Omega-Numworks/Omega/wiki/Features)
+- [Main features](https://github.com/Omega-Numworks/Omega/wiki/Main-features)
 - [FAQ](https://github.com/Omega-Numworks/Omega/wiki/FAQ)
 
 **Developers**
