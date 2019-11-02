@@ -13,8 +13,6 @@ make MODEL=n0100 -j4
 make MODEL=n0100 epsilon_flash
 ```
 
-<!-- Alternatively, you can use [Omega Installer](https://github.com/Omega-Numworks/installer) `BETA` -->
-
 * For **n0110**:
 ```
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
@@ -22,6 +20,25 @@ cd Omega
 make clean
 make -j4
 make epsilon_flash
+```
+
+* For **simulator**
+```
+git clone --recursive https://github.com/Omega-Numworks/Omega.git
+cd Omega
+make PLATFORM=simulator clean
+make PLATFORM=simulator -j4
+cd output/release/simulator/linux
+./epsilon.bin
+```
+
+```
+Usage: ./epsilon.bin [options]
+Options:
+  -f, --fullscreen          Starts the emulator in fullscreen
+  -s, --screen-only         Disable the keyboard.
+  -u, --unresizable         Disable resizing the window.
+  -h, --help                Show this help menu.
 ```
 
 Important: Don't forget the `--recursive` tag, because Omega relies on submodules.
