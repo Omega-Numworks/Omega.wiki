@@ -58,7 +58,8 @@ sudo omega-cli
 
 ## With Omega WEB Installer `BETA`
 
-![Outdated](https://img.shields.io/badge/Omega%20version-Outdated%20(1.8)-orange?style=for-the-badge&logo=git)
+<!--![Outdated](https://img.shields.io/badge/Omega%20version-Outdated%20(1.8)-orange?style=for-the-badge&logo=git)-->
+![Up-to-date](https://img.shields.io/badge/Omega%20version-Lastest-green?style=for-the-badge&logo=git)
 
 [Click here and follow the steps!](https://omega-numworks.github.io/Omega-WEB-Installer/n0100/)
 
