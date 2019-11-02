@@ -23,5 +23,9 @@
 * [1.12.0] A new periodic table app
 * [1.12.1] get_keys() on Python!
 * [1.12.2] Fixed warnings during compilation
+* [1.12.3] Update contributors
+* [1.13.0] Accessibility settings
+* [1.13.0] Accessibility translations
+* [1.13.2] Module time in toolbox
 
 <!--### In development (dev branch)-->
