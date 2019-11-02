@@ -28,6 +28,12 @@
 ![Physics constants menu](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/physics-csts-menu.png)
 ![Physics constants](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/physics-csts.png)
 
+## Your name is displayed in the settings
+
+![Username](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/username.png)
+
+Note: your name cannot be changed until you reinstall Omega
+
 ## More steps for brightness (16 instead of 5)
 
 (No screenshots)
