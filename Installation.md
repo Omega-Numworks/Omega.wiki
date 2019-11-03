@@ -18,7 +18,7 @@ make MODEL=n0100 epsilon_flash
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
 make clean
-make USERNAME={Your name, max 15 characters} -j4
+make USERNAME={Your name, max 15 characters; for spaces, type "\ "} -j4
 make epsilon_flash
 ```
 
@@ -27,7 +27,7 @@ make epsilon_flash
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
 make PLATFORM=simulator clean
-make PLATFORM=simulator USERNAME={Your name, max 15 characters} -j4
+make PLATFORM=simulator USERNAME={Your name, max 15 characters; for spaces, type "\ "} -j4
 cd output/release/simulator/linux
 ./epsilon.bin
 ```
