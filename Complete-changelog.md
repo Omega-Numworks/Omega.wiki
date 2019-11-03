@@ -29,5 +29,7 @@
 * [1.13.2] Module time in toolbox
 * [1.13.3] Add command-line arguments support
 * [1.13.4] Add username in the settings
+* [1.13.5] Remove username row if N/A
+* [1.13.6] Fix spaces in username
 
 <!--### In development (dev branch)-->
