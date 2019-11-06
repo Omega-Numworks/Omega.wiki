@@ -31,5 +31,9 @@
 * [1.13.4] Add username in the settings
 * [1.13.5] Remove username row if N/A
 * [1.13.6] Fix spaces in username
+* [1.13.7] Fixed multiplication symbols in toolbox
+* [1.13.8] Atom app updated
+* [1.13.9] 3 new constants (physics)
+
 
 <!--### In development (dev branch)-->
