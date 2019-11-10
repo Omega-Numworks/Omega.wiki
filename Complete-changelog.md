@@ -11,18 +11,18 @@
 * [1.7.0] Lava OS Contributors in settings
 * [1.8.0] Lava OS becomes Omega!
 * [1.8.1] Update contributors
-* [1.8.2] Fix German translations
+* [1.8.2] FIX German translations
 * [1.9.0] Epsilon updated to 12.0.0
-* [1.9.1] Fixed: chemical constants duplication (code side)
+* [1.9.1] FIX chemical constants duplication (code side)
 * [1.10.0] New RPN app!
 * [1.10.1] Update contributors
-* [1.10.2] Fixed: contributors duplication (code side)
+* [1.10.2] FIX contributors duplication (code side)
 * [1.10.3] 32 KB Python heap instead of a 16 KB
 * [1.10.4] Fix child display in settings
 * [1.11.0] Physics constants
 * [1.12.0] A new periodic table app
 * [1.12.1] get_keys() on Python!
-* [1.12.2] Fixed warnings during compilation
+* [1.12.2] FIX warnings during compilation
 * [1.12.3] Update contributors
 * [1.13.0] Accessibility settings
 * [1.13.1] Accessibility translations
@@ -30,10 +30,13 @@
 * [1.13.3] Add command-line arguments support
 * [1.13.4] Add username in the settings
 * [1.13.5] Remove username row if N/A
-* [1.13.6] Fix spaces in username
-* [1.13.7] Fixed multiplication symbols in toolbox
+* [1.13.6] FIX spaces in username
+* [1.13.7] FIX multiplication symbols in toolbox
 * [1.13.8] Atom app updated
 * [1.13.9] 3 new constants (physics)
+* [1.13.10] FIX workshop crash!
+* [1.14.0] Massive refactor of settings
+* [1.15.0] You can now compile the simulator
 
 
 <!--### In development (dev branch)-->
