@@ -37,6 +37,7 @@
 * [1.13.10] FIX workshop crash!
 * [1.14.0] Massive refactor of settings
 * [1.15.0] You can now compile the simulator
+* [1.15.1] Updated Atom
 
 
 <!--### In development (dev branch)-->
