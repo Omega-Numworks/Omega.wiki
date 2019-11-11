@@ -38,6 +38,7 @@
 * [1.14.0] Massive refactor of settings
 * [1.15.0] You can now compile the simulator
 * [1.15.1] Updated Atom
+* [1.15.2] Make binpack target work, changed logo
 
 
 <!--### In development (dev branch)-->
