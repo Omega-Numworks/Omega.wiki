@@ -41,6 +41,7 @@
 * [1.15.2] Make binpack target work, changed logo
 * [1.15.3] Updated Atom
 * [1.15.4] Updated Epsilon
+* [1.15.5] Updated Epsilon
 
 
 <!--### In development (dev branch)-->
