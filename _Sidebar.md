@@ -6,7 +6,7 @@
 - [FAQ](https://github.com/Omega-Numworks/Omega/wiki/FAQ)
 
 **Developers**
-- [Join the chat](https://join.slack.com/t/omeganumworks/shared_invite/enQtNzg3NDI0NDkxMzQ1LTgzZTYxNjI3NGEwMGFhYzdiYTEwYzk5ZWYwMGVlOWM0YjhlNTJkODVjZjllZWIzNmQ0YjY0MmQ4ZjVjNDc1ZjA)
+- [Join the chat](https://join.slack.com/t/omeganumworks/shared_invite/enQtODI0NjU5NDU2MDUwLTRkODc1NDgzNmJkMzNlZGEyYWU2YzNlOWY4NWZlZjk1ZTM0YzY0ZjJjYTgyYzYwNDA1ZWZiYmUyMjA2MGU0ZDM)
 - [Contributing](https://github.com/Omega-Numworks/Omega/wiki/Contributing)
 - [Checklist before each new major release](https://github.com/Omega-Numworks/Omega/wiki/To-check-before-each-new-major-release!)
 - [Complete changelog](https://trello.com/b/YazFoGuG)
