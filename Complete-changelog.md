@@ -1,3 +1,5 @@
+# Page outdated. The complete changelog can now be found here: [https://trello.com/b/YazFoGuG](https://trello.com/b/YazFoGuG)
+
 ### Changelog
 
 * [1.0.0] Symbolic Calculation
