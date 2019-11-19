@@ -45,7 +45,7 @@
 * [1.15.5] Updated Epsilon
 * [1.15.6] Reordered settings
 * [1.16.0] Add the ability to change the multiplication sign
-* [1.16.1] FIX: hardware test shortcut position in the settings
+* [1.16.1] FIX Hardware test shortcut position in the settings
 
 ### In development, now available on the beta branch (`omega-dev`)
 * [1.17.0] User-friendly settings for the multiplication sign
