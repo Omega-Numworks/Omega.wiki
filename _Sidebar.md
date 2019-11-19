@@ -9,7 +9,7 @@
 - [Join the chat](https://join.slack.com/t/omeganumworks/shared_invite/enQtODI0NjU5NDU2MDUwLTRkODc1NDgzNmJkMzNlZGEyYWU2YzNlOWY4NWZlZjk1ZTM0YzY0ZjJjYTgyYzYwNDA1ZWZiYmUyMjA2MGU0ZDM)
 - [Contributing](https://github.com/Omega-Numworks/Omega/wiki/Contributing)
 - [Checklist before each new major release](https://github.com/Omega-Numworks/Omega/wiki/To-check-before-each-new-major-release!)
-- [Complete changelog](https://trello.com/b/YazFoGuG)
+- [Complete changelog](https://github.com/Omega-Numworks/Omega/wiki/Complete-changelog)
 
 **Related repositories**
 - [Omega CLI Installer `BETA`](https://github.com/Omega-Numworks/Omega-CLI-Installer)
