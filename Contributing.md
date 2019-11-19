@@ -2,10 +2,9 @@
 
 ```
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
-git checkout omega-dev
 ```
 
-- To **fix issues**, contribute on the `omega-master` branch
+- To **fix issues**, contribute on the `omega-hotfix` branch
 - To **develop new features**, contribute on the `omega-dev` branch
 
 ## Versions
