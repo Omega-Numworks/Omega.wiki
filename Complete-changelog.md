@@ -49,4 +49,4 @@
 
 ### In development, now available on the beta branch (`omega-dev`)
 * [1.17.0] User-friendly settings for the multiplication sign
-* [1.17.0] Theme manager with a Dark Theme 😱
+* [1.17.0] Theming engine with a Dark Theme 😱
