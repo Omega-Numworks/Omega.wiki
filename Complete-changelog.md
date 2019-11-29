@@ -51,4 +51,4 @@
 ### In development, now available on the beta branch (`omega-dev`)
 * [1.17.0] User-friendly settings for the multiplication sign
 * [1.17.0] Theming engine with a Dark Theme 😱
-* [1.17.0] Rpn disabled temporarily on the dev branch; we’re trying to fix an issue that causes crash during compilation.
+* [1.17.0] Omega Theme enabled by default
