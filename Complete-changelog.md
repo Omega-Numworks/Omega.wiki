@@ -1,4 +1,3 @@
-# 1.0 to 1.16
 ### Changelog
 
 * [1.0.0] Symbolic Calculation
@@ -47,8 +46,9 @@
 * [1.16.0] Add the ability to change the multiplication sign
 * [1.16.1] FIX Hardware test shortcut position in the settings
 * [1.16.2] FIX Math options > Result format crash
+* [1.17.0] User-friendly settings for the multiplication sign
+* [1.17.0] RPN app fixed
+* [1.17.0] Omega Theme enabled by default
 
 ### In development, now available on the beta branch (`omega-dev`)
-* [1.17.0] User-friendly settings for the multiplication sign
 * [1.17.0] Theming engine with a Dark Theme 😱
-* [1.17.0] Omega Theme enabled by default
