@@ -45,3 +45,7 @@ Note: your name cannot be changed until you reinstall Omega. To change it, use `
 ## 32 KB Python heap instead of 16 KB
 
 (No screenshots)
+
+## Custom themes
+
+(See screenshots on this page)
