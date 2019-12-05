@@ -46,6 +46,6 @@ Note: your name cannot be changed until you reinstall Omega. To change it, use `
 
 (No screenshots)
 
-## Custom themes
+## Omega theme
 
 (See screenshots on this page)
