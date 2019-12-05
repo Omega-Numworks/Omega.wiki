@@ -10,10 +10,6 @@
 
 ![Atom](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/atom.png)
 
-## Accessibility settings
-
-![Invert colors](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/accessibility-invert.png)
-
 ## get_keys()
 
 (No screenshots)
@@ -45,6 +41,10 @@ Note: your name cannot be changed until you reinstall Omega. To change it, use `
 ## 32 KB Python heap instead of 16 KB
 
 (No screenshots)
+
+## Accessibility settings
+
+![Invert colors](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/accessibility-invert.png)
 
 ## Omega theme
 
