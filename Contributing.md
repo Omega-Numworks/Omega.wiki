@@ -4,8 +4,15 @@
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 ```
 
-- To **fix issues**, contribute on the `omega-hotfix` branch
-- To **develop new features**, contribute on the `omega-dev` branch
+- To **fix issues**
+```bash
+git checkout --recurse-submodules omega-hotfix
+```
+
+- To **develop new features**
+```bash
+git checkout --recurse-submodules omega-dev
+```
 
 ## Versions
 
