@@ -51,4 +51,5 @@
 * [1.17.0] Omega Theme enabled by default
 
 ### In development, now available on the beta branch (`omega-dev`)
-* [1.17.0] Theming engine with a Dark Theme 😱
+* [1.18.0] Theming engine with a Dark Theme 😱
+* [1.18.0] MicroPython version is now displayed in the settings
