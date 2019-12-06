@@ -11,7 +11,6 @@ git clone --recursive https://github.com/Omega-Numworks/Omega.git
 
 Please do **not** increment the version of `EPSILON_CUSTOM_VERSION` in the file `build/config.mak`. It will be made during the merge of your pull requests.
 
-
 ## Update submodules
 
 ```
