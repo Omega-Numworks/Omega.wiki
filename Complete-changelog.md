@@ -53,3 +53,5 @@
 ### In development on the beta branch (`omega-dev`)
 * [1.18.0] Theming engine with a Dark Theme 😱
 * [1.18.0] MicroPython version is now displayed in the settings
+* [1.18.0] shift + "+/-" increase/decrease the brightness
+* [1.18.0] shift + "(" writes "()"
