@@ -48,7 +48,7 @@
 * [1.16.2] FIX Math options > Result format crash
 * [1.17.0] User-friendly settings for the multiplication sign
 * [1.17.0] RPN app fixed
-* [1.17.0] The palette is now larger
+* [1.17.0] The palette is now larger to allow very customizable themes
 * [1.17.0] Omega Theme
 
 ### In development on the beta branch (`omega-dev`)
