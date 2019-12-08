@@ -34,7 +34,7 @@ Note: your name cannot be changed until you reinstall Omega. To change it, use `
 
 (No screenshots)
 
-## Choosing the multiplication sign
+## Choosing the multiplication sign
 
 ![Multiplication sign](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/multiplication-sign.png)
 
