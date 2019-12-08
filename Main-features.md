@@ -12,7 +12,11 @@
 
 ## get_keys()
 
-No screenshots
+```python
+from kandinsky import *
+get_keys()
+```
+It returns a `set` with the key pressed (ex: `{'EXE'}`).
 
 ## Molar masses (chemistry)
 
@@ -32,7 +36,7 @@ Note: your name cannot be changed until you reinstall Omega. To change it, use `
 
 ## More steps for brightness (16 instead of 5)
 
-(No screenshots)
+No screenshots
 
 ## Choosing the multiplication sign
 
