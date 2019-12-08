@@ -12,7 +12,7 @@
 
 ## get_keys()
 
-(No screenshots)
+No screenshots
 
 ## Molar masses (chemistry)
 
