@@ -34,6 +34,10 @@ Note: your name cannot be changed until you reinstall Omega. To change it, use `
 
 (No screenshots)
 
+## You can choose the multiplication sign
+
+![Multiplication sign](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/multiplication-sign.png)
+
 ## Different colors for the LED in exam mode
 
 ![Leds](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/led-color.png)
