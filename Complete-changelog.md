@@ -49,7 +49,7 @@
 * [1.17.0] User-friendly settings for the multiplication sign
 * [1.17.0] RPN app fixed
 * [1.17.0] The palette is now larger to allow very customizable themes
-* [1.17.0] Omega Theme
+* [1.17.0] Omega Light theme (installed by default)
 
 ### In development on the beta branch (`omega-dev`)
 * [1.18.0] Theming engine with a Dark Theme 😱
