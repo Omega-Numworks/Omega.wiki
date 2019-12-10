@@ -29,6 +29,8 @@ You can have some ideas of new features [here](https://github.com/orgs/Omega-Num
 
 ## A badge for [TIPlanet](https://tiplanet.org/)
 
+In profile > Edit signature, paste this:
+
 ```
 [url=https://github.com/Omega-Numworks/Omega][imagewidth=550]https://github.com/Omega-Numworks/Omega-Design/raw/master/Omega-Signature.png[/imagewidth][/url]
 ```
