@@ -34,3 +34,5 @@ In profile > Edit signature, paste this:
 ```
 [url=https://github.com/Omega-Numworks/Omega][imagewidth=550]https://github.com/Omega-Numworks/Omega-Design/raw/master/Omega-Signature.png[/imagewidth][/url]
 ```
+
+![Badge](https://github.com/Omega-Numworks/Omega-Design/raw/master/Omega-Signature.png)
