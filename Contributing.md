@@ -1,17 +1,13 @@
 ## Download
 
-```
-git clone --recursive https://github.com/Omega-Numworks/Omega.git
-```
-
 - To **fix issues**
 ```bash
-git checkout --recurse-submodules omega-hotfix
+git clone --recurse-submodules --branch omega-hotfix https://github.com/Omega-Numworks/Omega.git
 ```
 
 - To **develop new features**
 ```bash
-git checkout --recurse-submodules omega-dev
+git clone --recurse-submodules --branch omega-dev https://github.com/Omega-Numworks/Omega.git
 ```
 
 ## Versions
