@@ -24,6 +24,8 @@ Please do **not** increment the version of `EPSILON_CUSTOM_VERSION` in the file 
 git submodule update --remote
 ```
 
+Note: Do this only if you know what you're doing
+
 ## What can I do?
 You can have some ideas of new features [here](https://github.com/orgs/Omega-Numworks/projects/5), and to see issues to fix, you can go [here](https://github.com/orgs/Omega-Numworks/projects/3). You can also see the "issues" tab on GitHub.
 
