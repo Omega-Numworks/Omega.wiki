@@ -52,7 +52,11 @@
 * [1.17.0] Omega Light theme (installed by default)
 
 ### In development on the beta branch (`omega-dev`)
-* [1.18.0] Theming engine with a Dark Theme 😱
+<!--* [1.18.0] Theming engine with a Dark Theme 😱-->
 * [1.18.0] MicroPython version is now displayed in the settings
 * [1.18.0] shift + "+/-" increase/decrease the brightness
 * [1.18.0] shift + "(" writes "()"
+* [1.18.0] Convert symbol_controller into preferences_controller
+* [1.18.0] Reorganized storage
+* [1.18.0] New option for symbolic calculation in exam mode
+* [1.18.0] Symbolic calculation indicator displayed in the toolbar with exam mode enabled
