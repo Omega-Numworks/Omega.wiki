@@ -62,4 +62,4 @@
 * [1.18.0] Symbolic calculation indicator displayed in the toolbar with exam mode enabled
 * [1.18.0] Keep backspace operation in alpha lock mode
 * [1.18.0] New External app (v2) ; allows you to install GIAC and Nofrendo from https://zardam.github.io/nw-external-apps/
-* [1.18.0] Various improvements to build system
+* [1.18.0] Various improvements to the build system
