@@ -17,7 +17,7 @@ Please do **not** increment the version of `EPSILON_CUSTOM_VERSION` in the file 
 ## Update submodules
 
 ```
-git submodule update --remote
+git submodule update --remote --merge
 ```
 
 Note: Do this only if you know what you're doing
