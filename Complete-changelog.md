@@ -56,11 +56,15 @@
 * [1.18.0] shift + "(" writes "()"
 * [1.18.0] Convert symbol_controller into preferences_controller
 * [1.18.0] Reorganized storage
-* [1.18.0] New option for symbolic calculation in exam mode
-* [1.18.0] Symbolic calculation indicator displayed in the toolbar with exam mode enabled
+* [1.18.0] Exam mode: you can now choose between 3 modes: "standard", "no symbolic" and "Dutch"
+* [1.18.0] Symbolic calculation indicator displayed in the toolbar
 * [1.18.0] Keep backspace operation in alpha lock mode
 * [1.18.0] New External app (v2) ; allows you to install GIAC and Nofrendo from https://zardam.github.io/nw-external-apps/
 * [1.18.0] Various improvements to the build system
+* [1.18.0] The contributors usernames (@...) are now displayed
+* [1.18.0] Doxygen added (to document the source code)
+* [1.18.0] Some labels are fixed in the settings. They were too long.
+* [1.18.0] Colors of the exam mode logo are fixed
 
 
 <!--### In development on the beta branch (`omega-dev`)-->
