@@ -50,6 +50,8 @@
 * [1.17.0] RPN app fixed
 * [1.17.0] The palette is now larger to allow very customizable themes
 * [1.17.0] Omega Light theme (installed by default)
+* [1.17.1] Fixed an issue with the multiplication symbol
+* [1.17.2] Fixed colors of the exam mode popup
 * [1.18.0] Theming engine with a Dark Theme of Omega 😱 Usage: ´OMEGA_THEME=name_of_the_theme´
 * [1.18.0] MicroPython version is now displayed in the settings
 * [1.18.0] shift + "+/-" increase/decrease the brightness
