@@ -50,9 +50,7 @@
 * [1.17.0] RPN app fixed
 * [1.17.0] The palette is now larger to allow very customizable themes
 * [1.17.0] Omega Light theme (installed by default)
-
-### In development on the beta branch (`omega-dev`)
-* [1.18.0] Theming engine with a Dark Theme of Omega 😱
+* [1.18.0] Theming engine with a Dark Theme of Omega 😱 Usage: ´OMEGA_THEME=name_of_the_theme´
 * [1.18.0] MicroPython version is now displayed in the settings
 * [1.18.0] shift + "+/-" increase/decrease the brightness
 * [1.18.0] shift + "(" writes "()"
@@ -63,3 +61,6 @@
 * [1.18.0] Keep backspace operation in alpha lock mode
 * [1.18.0] New External app (v2) ; allows you to install GIAC and Nofrendo from https://zardam.github.io/nw-external-apps/
 * [1.18.0] Various improvements to the build system
+
+
+<!--### In development on the beta branch (`omega-dev`)-->
