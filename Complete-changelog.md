@@ -65,8 +65,9 @@
 * [1.18.0] Various improvements to the build system
 * [1.18.0] The contributors usernames (@...) are now displayed
 * [1.18.0] Doxygen added (to document the source code)
-* [1.18.0] Some labels are fixed in the settings. They were too long.
+* [1.18.0] Some labels are fixed in the settings. They were too long
 * [1.18.0] Colors of the exam mode logo are fixed
+* [1.18.1] External is now disabled in NoSym exam mode, to disable KhiCAS.
 
 
 <!--### In development on the beta branch (`omega-dev`)-->
