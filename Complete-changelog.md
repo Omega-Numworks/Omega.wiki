@@ -69,6 +69,8 @@
 * [1.18.0] Colors of the exam mode logo are fixed
 * [1.18.1] External is now disabled in NoSym exam mode, to disable KhiCAS.
 * [1.18.2] Fixed a bug where all contributors were not shown
-
+* [1.18.2] Android app: Removed telemetry
+* [1.18.2] Android app: New icon
+* [1.18.2] Android app: Changed app id
 
 <!--### In development on the beta branch (`omega-dev`)-->
