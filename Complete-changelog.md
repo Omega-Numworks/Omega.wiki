@@ -73,4 +73,5 @@
 * [1.18.2] Android app: New icon
 * [1.18.2] Android app: Changed app id
 
-<!--### In development on the beta branch (`omega-dev`)-->
+### In development on the beta branch (`omega-dev`)
+* [1.19.0] New option for font size for Python
