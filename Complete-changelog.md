@@ -72,7 +72,7 @@
 * [1.18.2] Android app: Removed telemetry
 * [1.18.2] Android app: New icon
 * [1.18.2] Android app: Changed app id
-* [1.18.3] FIX Shift- no longer writes "\"
+* [1.18.3] FIX Shift- no longer writes "\\"
 
 ### In development on the beta branch (`omega-dev`)
 * [1.19.0] New option for font size for Python
