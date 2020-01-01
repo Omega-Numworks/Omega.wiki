@@ -1,6 +1,6 @@
 ## Manually
 
-![Up-to-date](https://img.shields.io/badge/Omega%20version-Lastest-green?style=for-the-badge&logo=git)
+![Up-to-date](https://img.shields.io/badge/Omega%20version-Latest-green?style=for-the-badge&logo=git)
 
 First of all, follow **step 1** [here](https://www.numworks.com/resources/engineering/software/build/). Then:
 
