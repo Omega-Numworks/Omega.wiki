@@ -2,7 +2,7 @@
 <img src="https://github.com/Omega-Numworks/Omega-Design/blob/master/Omega.png" />
 </a>
 
-<p align="center"><b>Welcome to the wiki!</b></p>
+<p align="center"><b><i>Welcome to the wiki!</i></b></p>
 
 **Getting started**
 - [Installation](https://github.com/Omega-Numworks/Omega/wiki/Installation)
