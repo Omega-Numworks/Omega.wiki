@@ -76,14 +76,3 @@ First of all, follow **step 1** [here](https://www.numworks.com/resources/engine
 sudo pip install omega-cli
 sudo omega-cli
 ```
-
-## With Omega WEB Installer `BETA`
-
-![Outdated](https://img.shields.io/badge/Omega%20version-Outdated%20(1.8)-orange?style=for-the-badge&logo=git)
-<!--![Up-to-date](https://img.shields.io/badge/Omega%20version-Lastest-green?style=for-the-badge&logo=git)-->
-
-[Click here and follow the steps!](https://omega-numworks.github.io/Omega-WEB-Installer/n0100/)
-
-**Requirements**
-- Google Chrome/Chromium
-- The Numworks driver
