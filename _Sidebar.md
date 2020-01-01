@@ -7,7 +7,7 @@
 **Getting started**
 - [Installation](https://github.com/Omega-Numworks/Omega/wiki/Installation)
 - [Main features](https://github.com/Omega-Numworks/Omega/wiki/Main-features)
-- [FAQ](https://github.com/Omega-Numworks/Omega/wiki/FAQ)
+<!-- - [FAQ](https://github.com/Omega-Numworks/Omega/wiki/FAQ) -->
 
 **Developers**
 - [Join the chat](https://join.slack.com/t/omeganumworks/shared_invite/enQtODI0NjU5NDU2MDUwLTRkODc1NDgzNmJkMzNlZGEyYWU2YzNlOWY4NWZlZjk1ZTM0YzY0ZjJjYTgyYzYwNDA1ZWZiYmUyMjA2MGU0ZDM)
