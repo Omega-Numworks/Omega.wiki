@@ -13,7 +13,11 @@
 - [Complete changelog](https://github.com/Omega-Numworks/Omega/wiki/Complete-changelog)
 
 **Related repositories**
-- [Omega CLI Installer `BETA`](https://github.com/Omega-Numworks/Omega-CLI-Installer)
-- [Omega WEB Installer `BETA`](https://github.com/Omega-Numworks/Omega-WEB-Installer)
+
+- [Omega Themes](https://github.com/Omega-Numworks/Omega-Themes)
+- [Omega Website](https://github.com/Omega-Numworks/Omega-Website)
 - [Omega RPN](https://github.com/Omega-Numworks/Omega-RPN)
 - [Omega Atom](https://github.com/Omega-Numworks/Omega-Atom)
+- [Omega Converter](https://github.com/Omega-Numworks/Omega-Converter)
+- [Omega Design](https://github.com/Omega-Numworks/Omega-Design)
+- [Omega CLI Installer `BETA`](https://github.com/Omega-Numworks/Omega-CLI-Installer)
