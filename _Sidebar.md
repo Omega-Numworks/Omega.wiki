@@ -2,6 +2,8 @@
 <img src="https://github.com/Omega-Numworks/Omega-Design/blob/master/Omega.png" />
 </a>
 
+<div style="height: 12px;"></div>
+
 **Getting started**
 - [Installation](https://github.com/Omega-Numworks/Omega/wiki/Installation)
 - [Main features](https://github.com/Omega-Numworks/Omega/wiki/Main-features)
