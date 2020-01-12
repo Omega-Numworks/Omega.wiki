@@ -52,28 +52,37 @@
 * [1.17.0] Omega Light theme (installed by default)
 * [1.17.1] Fixed an issue with the multiplication symbol
 * [1.17.2] Fixed colors of the exam mode popup
-* [1.18.0] Theming engine with a Dark Theme of Omega 😱 Usage: ´OMEGA_THEME=name_of_the_theme´
-* [1.18.0] MicroPython version is now displayed in the settings
-* [1.18.0] shift + "+/-" increase/decrease the brightness
-* [1.18.0] shift + "(" writes "()"
-* [1.18.0] Convert symbol_controller into preferences_controller
-* [1.18.0] Reorganized storage
-* [1.18.0] Exam mode: you can now choose between 3 modes: "standard", "no symbolic" and "Dutch"
-* [1.18.0] Symbolic calculation indicator displayed in the toolbar
-* [1.18.0] Keep backspace operation in alpha lock mode
-* [1.18.0] New External app (v2) ; allows you to install GIAC and Nofrendo from https://zardam.github.io/nw-external-apps/
-* [1.18.0] Various improvements to the build system
-* [1.18.0] The contributors usernames (@...) are now displayed
-* [1.18.0] Doxygen added (to document the source code)
-* [1.18.0] Some labels are fixed in the settings. They were too long
-* [1.18.0] Colors of the exam mode logo are fixed
-* [1.18.1] External is now disabled in NoSym exam mode, to disable KhiCAS.
-* [1.18.2] Fixed a bug where all contributors were not shown
-* [1.18.2] Android app: Removed telemetry
-* [1.18.2] Android app: New icon
-* [1.18.2] Android app: Changed app id
-* [1.18.3] FIX Shift- no longer writes "\\"
-* [1.18.4] FIX Crash with e^(i*pi)
 
-### In development on the beta branch (`omega-dev`)
-* [1.19.0] New option for font size for Python
+## Omega 1.18
+* [1.18.0] New: Theming engine with a Dark Theme of Omega 😱 Usage: ´OMEGA_THEME=name_of_the_theme´
+* [1.18.0] New: MicroPython version is now displayed in the settings
+* [1.18.0] New: Shift + "+/-" increase/decrease the brightness
+* [1.18.0] New: Shift + "(" writes "()"
+* [1.18.0] New: Exam mode: you can now choose between 3 modes: "standard", "no symbolic" and "Dutch"
+* [1.18.0] New: Symbolic calculation indicator displayed in the toolbar
+* [1.18.0] New: Keep backspace operation in alpha lock mode
+* [1.18.0] New: External app (v2) ; allows you to install GIAC and Nofrendo from https://zardam.github.io/nw-external-apps/
+* [1.18.0] New: Various improvements to the build system
+* [1.18.0] New: The contributors usernames (@...) are now displayed
+* [1.18.0] New: Doxygen added (to document the source code)
+* [1.18.0] Change: Convert symbol_controller into preferences_controller
+* [1.18.0] Change: Reorganized storage
+* [1.18.0] Fix: Some labels are fixed in the settings. They were too long
+* [1.18.0] Fix: Background of the exam mode logo was wrong
+* [1.18.1] Fix: External is now disabled in NoSym exam mode, to disable KhiCAS.
+* [1.18.2] Fix: All contributors were not shown
+* [1.18.2] Removed: Telemetry in the android app
+* [1.18.2] New: Omega icon in the android app
+* [1.18.2] Change: changed app id in the android app
+* [1.18.3] Fix: Shift- no longer writes "\\"
+* [1.18.4] Fix: Crash with e^(i*pi) or cos(0)
+
+## In development on the beta branch (`omega-dev`)
+* [1.19.0] New: Option for font size for Python
+* [1.19.0] New: Hungarian language!
+* [1.19.0] New: Red color choice for the LED
+* [1.19.0] New: Infos about external apps
+* [1.19.0] Change: Removed static buffers
+* [1.19.0] Fixed: apps dependency in ion
+* [1.19.0] Fixed: the sign of *10^
+* [1.19.0] Fixed: "Activate exam mode" button stayed highlighted
