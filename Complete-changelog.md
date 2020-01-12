@@ -8,8 +8,8 @@
 * [1.19.0] New: Red color choice for the LED
 * [1.19.0] New: Url to install apps + infos about External available in the app
 * [1.19.0] Change: Removed static buffers
-* [1.19.0] Fixed: apps dependency in ion
-* [1.19.0] Fixed: the sign of *10^
+* [1.19.0] Fixed: Apps dependency in ion
+* [1.19.0] Fixed: The sign of *10^
 * [1.19.0] Fixed: "Activate exam mode" button stayed highlighted
 
 ---
