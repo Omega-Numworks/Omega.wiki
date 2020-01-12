@@ -6,7 +6,7 @@
 * [1.19.0] New: Option for font size for Python
 * [1.19.0] New: Hungarian language!
 * [1.19.0] New: Red color choice for the LED
-* [1.19.0] New: Infos about external apps
+* [1.19.0] New: Url to install apps + infos about External available in the app
 * [1.19.0] Change: Removed static buffers
 * [1.19.0] Fixed: apps dependency in ion
 * [1.19.0] Fixed: the sign of *10^
