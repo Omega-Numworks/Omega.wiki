@@ -14,7 +14,7 @@
 
 ---
 
-### Omega 1.18 `RELEASE`
+### Omega 1.18 `LATEST RELEASE`
 * [1.18.0] New: Theming engine with a Dark Theme of Omega 😱 Usage: `OMEGA_THEME=name_of_the_theme`
 * [1.18.0] New: MicroPython version is now displayed in the settings
 * [1.18.0] New: Shift + "+/-" increase/decrease the brightness
