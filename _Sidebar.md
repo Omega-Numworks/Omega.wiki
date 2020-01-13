@@ -12,7 +12,7 @@
 **Developers**
 - [Join the Discord](https://dis​cord.gg/hjH3​gtd)
 - [Contributing](https://github.com/Omega-Numworks/Omega/wiki/Contributing)
-- [Changelog](https://github.com/Omega-Numworks/Omega/wiki/Complete-changelog)
+- [Changelog](https://github.com/Omega-Numworks/Omega/wiki/Changelog)
 
 **Related repositories**
 
