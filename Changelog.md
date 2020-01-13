@@ -4,7 +4,7 @@
 > The following changes are currently under development, and may already be available on the development branch (`omega-dev`).
 
 * [1.19.0] New: Omega Icons!
-* [1.19.0] New: Option for font size for Python
+* [1.19.0] New: Option for font size for Python (will be soon reverted, since Epsilon decided to implement it too)
 * [1.19.0] New: Hungarian language!
 * [1.19.0] New: Red color choice for the LED
 * [1.19.0] New: Url to install apps + infos about External available in the app
