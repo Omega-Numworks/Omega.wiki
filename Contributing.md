@@ -1,11 +1,11 @@
 ## Download
 
-- To **fix issues**
+- To **fix issues in an emergency**
 ```bash
 git clone --recurse-submodules --branch omega-hotfix https://github.com/Omega-Numworks/Omega.git
 ```
 
-- To **develop new features**
+- To **develop new features**, or to **fix minor issues**
 ```bash
 git clone --recurse-submodules --branch omega-dev https://github.com/Omega-Numworks/Omega.git
 ```
