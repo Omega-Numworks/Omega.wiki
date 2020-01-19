@@ -38,6 +38,7 @@
 * [1.18.2] Change: changed app id in the android app
 * [1.18.3] Fix: Shift- no longer writes "\\"
 * [1.18.4] Fix: Crash with e^(i*pi) or cos(0)
+* [1.18.5] New: Red LED in exam mode
 
 ---
 
