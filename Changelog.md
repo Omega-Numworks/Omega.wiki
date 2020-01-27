@@ -11,6 +11,7 @@
 * [1.19.0] New: Url to install apps + infos about External available in the app
 * [1.19.0] New: In the Python app, `shift+up` leads to the beginning of the script and `shift+down` allows you to jump to the end.
 * [1.19.0] New: External is removed of n0100 and the web simulator.
+* [1.19.0] New: Code-side system to check if an app is available in a specific exam mode (`NoExaminationLevel`, `BasicExaminationLevel` and `StrictExaminationLevel`)
 * [1.19.0] Change: Removed static buffers
 * [1.19.0] Change: The exam mode icon is now better positioned.
 * [1.19.0] Fixed: With `get_keys()` 2 keys were inverted (right and up)
