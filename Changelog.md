@@ -10,8 +10,10 @@
 * [1.19.0] New: Red, purple and orange color choices for the LED
 * [1.19.0] New: Url to install apps + infos about External available in the app
 * [1.19.0] New: In the Python app, `shift+up` leads to the beginning of the script and `shift+down` allows you to jump to the end.
+* [1.19.0] New: RAM usage in the settings
 * [1.19.0] New: External is removed of n0100 and the web simulator.
 * [1.19.0] New: Code-side system to check if an app is available in a specific exam mode (`NoExaminationLevel`, `BasicExaminationLevel` and `StrictExaminationLevel`)
+* [1.19.0] New: Beta testers added in the contributors list
 * [1.19.0] Change: Removed static buffers
 * [1.19.0] Change: The exam mode icon is now better positioned.
 * [1.19.0] Fixed: With `get_keys()` 2 keys were inverted (right and up)
@@ -21,6 +23,8 @@
 * [1.19.0] Fixed: Remove static buffers
 * [1.19.0] Fixed: "Activate exam mode" button stayed highlighted
 * [1.19.0] Fixed: The Onboarding logo is now better
+* [1.19.0] Fixed: `Shift + ÷` displays "%" instead of nothing
+* [1.19.0] Fixed: In French, the description of "monotonic function" is fixed
 
 ---
 
