@@ -1,5 +1,5 @@
 <a href="https://github.com/Omega-Numworks/Omega/wiki/Home">
-<img src="https://github.com/Omega-Numworks/Omega-Design/blob/master/Omega.png" />
+<img src="https://github.com/Omega-Numworks/Omega-Design/blob/master/Logos/Omega-Logo-Full.png" />
 </a>
 
 <p align="center"><b><i>Welcome to the wiki!</i></b></p>
