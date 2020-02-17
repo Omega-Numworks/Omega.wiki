@@ -4,8 +4,9 @@
 > The following changes are currently under development, and may already be available on the development branch (`omega-dev`).
 
 * [1.19.0] New: Omega Icons!
-* [1.19.0] New: Option for font size for Python (will be soon reverted, since Epsilon decided to implement it too)
+* ~~[1.19.0] New: Option for font size for Python (will be soon reverted, since Epsilon decided to implement it too)~~ Done on Epsilon
 * [1.19.0] New: Hungarian language!
+* [1.19.0] New: Compact display in the calculation app
 * [1.19.0] New: In the Python app, there is a new option to duplicate a script
 * [1.19.0] New: Red, purple and orange color choices for the LED
 * [1.19.0] New: Url to install apps + infos about External available in the app
@@ -25,6 +26,7 @@
 * [1.19.0] Fixed: The Onboarding logo is now better
 * [1.19.0] Fixed: `Shift + ÷` displays "%" instead of nothing
 * [1.19.0] Fixed: In French, the description of "monotonic function" is fixed
+* [1.19.0] Fixed: Some problems with alpha(lock)+backspace fixed
 
 ---
 
