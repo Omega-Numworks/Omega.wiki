@@ -11,7 +11,3 @@
 ## About
 
 Omega is a fork of Numworks' Epsilon, the OS that runs on their calculator, which brings many features to it. Omega is for the people who want to add features to the calculator, but cannot because they have been rejected by Numworks (for reasons that are 100% understandable!).
-
-## Need help ?
-
-<iframe src="https://discordapp.com/widget?id=663420259851567114&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
