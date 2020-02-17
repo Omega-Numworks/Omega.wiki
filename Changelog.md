@@ -26,7 +26,7 @@
 * [1.19.0] Fixed: The Onboarding logo is now better
 * [1.19.0] Fixed: `Shift + ÷` displays "%" instead of nothing
 * [1.19.0] Fixed: In French, the description of "monotonic function" is fixed
-* [1.19.0] Fixed: Some problems with alpha(lock)+backspace fixed
+* [1.19.0] Fixed: Some problems with alpha(lock)+backspace
 
 ---
 
