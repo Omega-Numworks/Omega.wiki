@@ -3,6 +3,7 @@
 
 > The following changes are currently under development, and may already be available on the development branch (`omega-dev`).
 
+* [1.19.0] New: Updated to Epsilon 13 (bêta)!
 * [1.19.0] New: Omega Icons!
 * ~~[1.19.0] New: Option for font size for Python (will be soon reverted, since Epsilon decided to implement it too)~~ Done on Epsilon
 * [1.19.0] New: Hungarian language!
