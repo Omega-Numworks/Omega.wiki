@@ -3,7 +3,7 @@
 
 ### Omega 1.20 `BETA`
 
-Nothing for the moment
+* [1.20.0] Change: Result display is now displayed in "Math settings"
 
 ### Omega 1.19.1 `BETA`
 
