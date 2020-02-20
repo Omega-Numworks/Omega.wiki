@@ -1,9 +1,22 @@
+<details>
+<summary>Click here to see the changelog of Omega 1.19.1 (beta) and Omega 1.20 (beta)</summary>
 
-### Omega 1.19 `BETA`
+### Omega 1.20 `BETA`
 
-> The following changes are currently under development, and may already be available on the development branch (`omega-dev`).
+Nothing for the moment
 
-* [1.19.0] New: Updated to Epsilon 13 (bêta)!
+### Omega 1.19.1 `BETA`
+
+* [1.19.1] Update: Epsilon updated (especially `Fix input(), that did not return the input` and `Allow interruption of infinite print loops`)
+* [1.19.1] Change: Free 1776 bytes of heap
+* [1.19.1] Fixed: Some Hungarian translations
+
+</details>
+
+---
+
+### Omega 1.19 `LATEST RELEASE`
+* [1.19.0] Update: Updated to Epsilon 13 (bêta)!
 * [1.19.0] New: Omega Icons!
 * ~~[1.19.0] New: Option for font size for Python (will be soon reverted, since Epsilon decided to implement it too)~~ Done on Epsilon
 * [1.19.0] New: Hungarian language!
@@ -31,7 +44,7 @@
 
 ---
 
-### Omega 1.18 `LATEST RELEASE`
+### Omega 1.18
 * [1.18.0] New: Theming engine with a Dark Theme of Omega 😱 Usage: `OMEGA_THEME=name_of_the_theme`
 * [1.18.0] New: MicroPython version is now displayed in the settings
 * [1.18.0] New: Shift + "+/-" increase/decrease the brightness
@@ -112,4 +125,3 @@
 * [1.17.0] New: Omega Light theme (installed by default)
 * [1.17.1] Fix: Fixed an issue with the multiplication symbol
 * [1.17.2] Fix: Fixed colors of the exam mode popup
-
