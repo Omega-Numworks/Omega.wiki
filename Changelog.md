@@ -9,9 +9,9 @@
 
 * [1.19.1] Update: Epsilon updated (especially `Fix input(), that did not return the input` and `Allow interruption of infinite print loops`)
 * [1.19.1] Change: Free 1776 bytes of heap
+* [1.19.1] Change: Disable the LED choice
 * [1.19.1] Fixed: Some problems with the Compact Display
 * [1.19.1] Fixed: Some Hungarian translations
-* [1.19.1] Disable the LED choice
 </details>
 
 ---
