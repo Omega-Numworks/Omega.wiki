@@ -10,6 +10,7 @@
 * [1.19.1] Update: Epsilon updated (especially `Fix input(), that did not return the input` and `Allow interruption of infinite print loops`)
 * [1.19.1] Change: Free 1776 bytes of heap
 * [1.19.1] Change: Disable the LED choice
+* [1.19.0] Change: In the Python app, `alpha+up` leads to the beginning of the script and `alpha+down` allows you to jump to the end. Same for `alpha+left` and `alpha+right`. Before, it was with the `shift` key, but it's now used to select the text.
 * [1.19.1] Fixed: Some problems with the Compact Display
 * [1.19.1] Fixed: Some Hungarian translations
 * [1.19.1] Fixed: Allow simulator to be loaded with multiple scripts.
@@ -26,7 +27,7 @@
 * [1.19.0] New: In the Python app, there is a new option to duplicate a script
 * [1.19.0] New: Red, purple and orange color choices for the LED
 * [1.19.0] New: Url to install apps + infos about External available in the app
-* ~~[1.19.0] New: In the Python app, `shift+up` leads to the beginning of the script and `shift+down` allows you to jump to the end.~~ Not working ; will be fixed soon
+* ~~[1.19.0] New: In the Python app, `shift+up` leads to the beginning of the script and `shift+down` allows you to jump to the end.~~ Not working. Fixed in 1.19.1
 * [1.19.0] New: RAM usage in the settings
 * [1.19.0] New: External is removed of n0100 and the web simulator.
 * [1.19.0] New: Code-side system to check if an app is available in a specific exam mode (`NoExaminationLevel`, `BasicExaminationLevel` and `StrictExaminationLevel`)
