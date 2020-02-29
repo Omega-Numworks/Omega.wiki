@@ -12,6 +12,7 @@
 * [1.19.1] Change: Disable the LED choice
 * [1.19.1] Fixed: Some problems with the Compact Display
 * [1.19.1] Fixed: Some Hungarian translations
+* [1.19.1] Fixed: Allow simulator to be loaded with multiple scripts.
 </details>
 
 ---
