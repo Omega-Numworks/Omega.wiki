@@ -4,7 +4,8 @@
 ### Omega 1.20 `BETA`
 
 * [1.20.0] New: Omega App (contributors, version, Discord, website)
-* [1.20.0] New: Many constants
+* [1.20.0] New: Added 67 constants
+* [1.20.0] New: Information during the compilation
 * [1.20.0] Change: Result display is now displayed in "Math settings"
 
 </details>
