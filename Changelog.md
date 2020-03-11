@@ -14,7 +14,7 @@
 
 ---
 
-### Omega 1.19.X `LATEST RELEASE`
+### Omega 1.19.x `LATEST RELEASE`
 * [1.19.0] Update: Updated to Epsilon 13 (bêta)!
 * [1.19.0] New: Omega Icons!
 * ~~[1.19.0] New: Option for font size for Python (will be soon reverted, since Epsilon decided to implement it too)~~ Done on Epsilon
@@ -50,7 +50,7 @@
 
 ---
 
-### Omega 1.18.X
+### Omega 1.18.x
 * [1.18.0] New: Theming engine with a Dark Theme of Omega 😱 Usage: `OMEGA_THEME=name_of_the_theme`
 * [1.18.0] New: MicroPython version is now displayed in the settings
 * [1.18.0] New: Shift + "+/-" increase/decrease the brightness
@@ -77,7 +77,7 @@
 
 ---
 
-### From 1.0.X to 1.17.X
+### From 1.0.x to 1.17.x
 
 * [1.0.0] New: Symbolic Calculation
 * [1.0.0] New: Lava OS version in settings > about
