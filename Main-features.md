@@ -72,3 +72,8 @@ Yes! :)
 <summary>Omega theme</summary>
 (See screenshots on this page)
 </details>
+
+<details>
+<summary>Hungarian language supported</summary>
+_No screenshots_
+</details>
