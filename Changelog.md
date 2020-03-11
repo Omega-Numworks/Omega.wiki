@@ -1,5 +1,5 @@
 <details>
-<summary>Click here to see the changelog of Omega 1.20 (beta)</summary>
+<summary>Click here to see the changelog of Omega 1.19.2 and Omega 1.20 (betas)</summary>
 
 ### Omega 1.20 `BETA`
 
@@ -9,6 +9,12 @@
 * [1.20.0] New: Added message when the compilation starts
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
+
+### Omega 1.19.2 `BETA`
+
+* [1.19.1] Update: Epsilon
+* [1.19.2] Fixed: Some problems with the Compact Display
+
 
 </details>
 
