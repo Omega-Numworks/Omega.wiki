@@ -77,3 +77,8 @@ Yes! :)
 <summary>Hungarian language supported</summary>
 _No screenshots_
 </details>
+
+<details>
+<summary>External apps (n0110 only)</summary>
+You can install apps from [https://zardam.github.io/nw-external-apps/](https://zardam.github.io/nw-external-apps/)
+</details>
