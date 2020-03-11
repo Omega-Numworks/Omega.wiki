@@ -1,52 +1,74 @@
-* Symbolic calculation
+<details>
+<summary>Symbolic calculation</summary>
 
 ![Symbolic calculation](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/symbolic-calculation.png)
+</details>
 
-* RPN app
+<details>
+<summary>RPN app</summary>
 
 ![RPN](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/rpn.png)
+</details>
 
-* Atom app
+<details>
+<summary>Atom app</summary>
 
 ![Atom](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/atom.png)
+</details>
 
-* get_keys()
+<details>
+<summary>get_keys()</summary>
 
 ```python
 from kandinsky import *
 get_keys()
 ```
 It returns a `set` with the key pressed (ex: `{'EXE'}`).
+</details>
 
-* Molar masses (chemistry)
+<details>
+<summary>Molar masses (chemistry)</summary>
 
 ![Chemistry constants menu](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/chem-csts-menu.png)
 ![Chemistry constants](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/chem-csts.png)
+</details>
 
-* Physics constants
+<details>
+<summary>Physics constants</summary>
 
 ![Physics constants menu](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/physics-csts-menu.png)
 ![Physics constants](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/physics-csts.png)
+</details>
 
-* Your name is displayed in the settings
+<details>
+<summary>Your name is displayed in the settings</summary>
 
 ![Username](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/username.png)
 
 Note: your name cannot be changed until you reinstall Omega. To change it, use `USERNAME='Your name'` during installation. See https://github.com/Omega-Numworks/Omega/wiki/Installation
+</details>
 
-* More steps for brightness (16 instead of 5)
+<details>
+<summary>More steps for brightness (16 instead of 5)</summary>
+You can also do `shift+` or `shift-` to increase/decrease the brightness outside of the settings.
+</details>
 
-No screenshots
-
-* Choosing the multiplication sign
-
+<details>
+<summary>Choosing the multiplication sign</summary>
 ![Multiplication sign](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/multiplication-sign.png)
+</details>
 
-* 32 KB Python heap instead of 16 KB
-* Accessibility settings
+<details>
+<summary>32 KB Python heap instead of 16 KB</summary>
+Yes! :)
+</details>
 
+<details>
+<summary>Accessibility settings</summary>
 ![Invert colors](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/accessibility-invert.png)
+</details>
 
-* Omega theme
-
+<details>
+<summary>Omega theme</summary>
 (See screenshots on this page)
+</details>
