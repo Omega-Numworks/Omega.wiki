@@ -70,7 +70,10 @@ Yes! :)
 
 <details>
 <summary>Omega theme</summary>
-(See screenshots on this page)
+
+![Invert colors](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/themes.png)
+
+See [https://github.com/Omega-Numworks/Omega-Themes](https://github.com/Omega-Numworks/Omega-Themes)
 </details>
 
 <details>
@@ -80,7 +83,8 @@ _No screenshots_
 
 <details>
 <summary>Compact display</summary>
-_No screenshots_
+
+![Invert colors](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/compact-display.png)
 </details>
 
 <details>
