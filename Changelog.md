@@ -15,7 +15,7 @@
 
 ### Omega 1.19.2 `BETA`
 
-* [1.19.1] Update: Epsilon
+* [1.19.2] Update: Epsilon
 * [1.19.2] Fixed: Some problems with the Compact Display
 
 
