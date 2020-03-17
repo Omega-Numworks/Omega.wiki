@@ -5,8 +5,11 @@
 
 * [1.20.0] New: Omega App (contributors, version, Discord, website)
 * [1.20.0] New: Added 67 constants
-* [1.20.0] New: Physics constants are now using the Epsilon units.
+* [1.20.0] New: New units
+* [1.20.0] New: Physics constants are now using the Epsilon units
 * [1.20.0] New: Added message when the compilation starts
+* [1.20.0] New: Compact display mode enabled by default
+* [1.20.0] New: The input field is now smaller in compact display mode
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
 
