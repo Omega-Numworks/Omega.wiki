@@ -11,6 +11,7 @@
 * [1.20.0] New: Compact display mode enabled by default
 * [1.20.0] New: The input field is now smaller in compact display mode
 * [1.20.0] New: Undef is hidden during symbolic calculation
+* [1.20.0] New: Shift + Home is now a shortcut to go to calculation (or the first app)
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
 
