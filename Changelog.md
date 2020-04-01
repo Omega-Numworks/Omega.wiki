@@ -16,7 +16,7 @@
 
 ### Omega 1.19.2 `BETA`
 
-* [1.19.2] Update: Epsilon (especially `Fix input(), that did not return the input`)
+* [1.19.2] Update: Epsilon (especially `Fix input(), that did not return the input` and `mathplotlib`)
 * [1.19.2] Fixed: Some problems with the Compact Display
 
 
@@ -106,7 +106,7 @@
 * [1.10.0] New RPN app!
 * [1.10.1] New: Update contributors
 * [1.10.2] Fix: Contributors duplication (code side)
-* [1.10.3] New: 32 KB Python heap instead of a 16 KB
+* ~~[1.10.3] New: 32 KB Python heap instead of a 16 KB~~ Done on Epsilon
 * [1.10.4] Fix: Child display in settings
 * [1.11.0] New: Physics constants
 * [1.12.0] New: A new periodic table app
