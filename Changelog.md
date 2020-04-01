@@ -14,11 +14,6 @@
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
 
-### Omega 1.19.2 `BETA`
-
-* [1.19.2] Update: Epsilon (especially `Fix input(), that did not return the input` and `mathplotlib`)
-* [1.19.2] Fixed: Some problems with the Compact Display
-
 
 </details>
 
@@ -57,6 +52,8 @@
 * [1.19.1] Fixed: Some problems with the Compact Display
 * [1.19.1] Fixed: Some Hungarian translations
 * [1.19.1] Fixed: Allow simulator to be loaded with multiple scripts.
+* [1.19.2] Update: Epsilon (especially `Fix input(), that did not return the input` and `mathplotlib`)
+* [1.19.2] Fixed: Some problems with the Compact Display
 
 ---
 
