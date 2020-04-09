@@ -8,6 +8,7 @@
 * [1.20.0] New: New units
 * [1.20.0] New: Physics constants are now using the Epsilon units
 * [1.20.0] New: Added message when the compilation starts
+* [1.20.0] New: Display the scripts size
 * [1.20.0] New: Compact display mode enabled by default
 * [1.20.0] New: Undef is hidden during symbolic calculation
 * [1.20.0] New: Shift + Home is now a shortcut to go to calculation (or the first app)
