@@ -45,7 +45,7 @@
 * [1.19.0] Fixed: The Onboarding logo is now better
 * [1.19.0] Fixed: `Shift + ÷` displays "%" instead of nothing
 * [1.19.0] Fixed: In French, the description of "monotonic function" is fixed
-* [1.19.0] Fixed: Some problems with alpha(lock)+backspace
+* ~~[1.19.0] Fixed: Some problems with alpha(lock)+backspace~~ Feature done on Epsilon
 * [1.19.1] Update: Epsilon updated (especially `Allow interruption of infinite print loops`)
 * [1.19.1] Change: Free 1776 bytes of heap
 * [1.19.1] Change: Disable the LED choice
@@ -65,7 +65,7 @@
 * [1.18.0] New: Shift + "(" writes "()"
 * [1.18.0] New: Exam mode: you can now choose between 3 modes: "standard", "no symbolic" and "Dutch"
 * [1.18.0] New: Symbolic calculation indicator displayed in the toolbar
-* [1.18.0] New: Keep backspace operation in alpha lock mode
+* ~~[1.18.0] New: Keep backspace operation in alpha lock mode~~ Done on Epsilon
 * [1.18.0] New: External app (v2) ; allows you to install GIAC and Nofrendo from https://zardam.github.io/nw-external-apps/
 * [1.18.0] New: Various improvements to the build system
 * [1.18.0] New: The contributors usernames (@...) are now displayed
