@@ -62,8 +62,10 @@ You can also do `shift+` or `shift-` to increase/decrease the brightness outside
 
 <details>
 <summary>32 KB Python heap instead of 16 KB</summary>
+
 Yes! :)
 **Note**: It's now available on Epsilon `>=13.2.0`. With Omega, you have this feature available with older versions.
+
 </details>
 
 <details>
