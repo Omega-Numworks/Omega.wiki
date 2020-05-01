@@ -55,7 +55,9 @@ You can also do `shift+` or `shift-` to increase/decrease the brightness outside
 
 <details>
 <summary>Choosing the multiplication sign</summary>
+
 ![Multiplication sign](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/multiplication-sign.png)
+
 </details>
 
 <details>
@@ -65,7 +67,9 @@ Yes! :)
 
 <details>
 <summary>Accessibility settings</summary>
+
 ![Invert colors](https://github.com/Omega-Numworks/Omega-Design/blob/master/screenshots/Omega/accessibility-invert.png)
+
 </details>
 
 <details>
@@ -89,5 +93,7 @@ _No screenshots_
 
 <details>
 <summary>External apps (n0110 only)</summary>
+
 You can install apps from [https://zardam.github.io/nw-external-apps/](https://zardam.github.io/nw-external-apps/)
+
 </details>
