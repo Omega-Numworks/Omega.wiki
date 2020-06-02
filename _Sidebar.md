@@ -20,6 +20,4 @@
 - [Omega Website](https://github.com/Omega-Numworks/Omega-Website)
 - [Omega RPN `APP`](https://github.com/Omega-Numworks/Omega-RPN)
 - [Omega Atom `APP`](https://github.com/Omega-Numworks/Omega-Atom)
-- [Omega Converter `APP`](https://github.com/Omega-Numworks/Omega-Converter)
 - [Omega Design](https://github.com/Omega-Numworks/Omega-Design)
-- [Omega CLI Installer `BETA`](https://github.com/Omega-Numworks/Omega-CLI-Installer)
