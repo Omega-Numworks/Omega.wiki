@@ -1,5 +1,5 @@
 <details>
-<summary>Click here to see the changelog of Omega 1.19.2 and Omega 1.20 (betas)</summary>
+<summary>Click here to see the changelog of Omega 1.20 (beta)</summary>
 
 ### Omega 1.20 `BETA`
 
