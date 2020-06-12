@@ -86,3 +86,21 @@ Important: Don't forget the `--recursive` tag, because Omega relies on submodule
 Also, you can change the number of processes that run in parallel during the build by changing the value of the `-j` flag.
 
 </details>
+
+
+
+
+
+<details>
+  <summary><b>3DS Simulator</b></summary>
+  
+You need devkitPro and devkitARM installed and in your path (instructions [here](https://devkitpro.org/wiki/Getting_Started))
+```
+make PLATFORM=simulator TARGET=3ds -j
+```
+You can then put epsilon.3dsx on a SD card to run it from the HBC or use 3dslink to launch it over the network:
+```
+3dslink output/release/simulator/3ds/epsilon.3dsx -a <3DS' IP ADDRESS>
+```
+
+</details>
