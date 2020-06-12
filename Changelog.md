@@ -15,6 +15,7 @@
 * [1.20.0] New: Omega supports RGB files without alpha channels.
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
+* [1.20.0] Change: Added Freedom Units. Made them not convert to IS units because of unexpected behaviour
 
 
 </details>
