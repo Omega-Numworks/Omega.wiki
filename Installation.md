@@ -98,7 +98,7 @@ You need devkitPro and devkitARM installed and in your path (instructions [here]
 ```
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
-git checkout omega-dev
+git checkout --recursive omega-dev
 make PLATFORM=simulator TARGET=3ds -j
 ```
 You can then put epsilon.3dsx on a SD card to run it from the HBC or use 3dslink to launch it over the network:
