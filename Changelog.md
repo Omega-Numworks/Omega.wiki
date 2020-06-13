@@ -56,7 +56,8 @@
 * [1.19.1] Change: In the Python app, `alpha+up` leads to the beginning of the script and `alpha+down` allows you to jump to the end. Same for `alpha+left` and `alpha+right`. Before, it was with the `shift` key, but it's now used to select the text.
 * [1.19.1] Fixed: Some problems with the Compact Display
 * [1.19.1] Fixed: Some Hungarian translations
-* [1.19.1] Fixed: Allow simulator to be loaded with multiple scripts.
+* [1.19.1] Fixed: Crash while compiling the official software
+* [1.19.1] Fixed: Allow simulator to be loaded with multiple scripts
 * [1.19.2] Update: Epsilon (especially `Fix input(), that did not return the input` and `mathplotlib`)
 * [1.19.2] Fixed: Some problems with the Compact Display
 
