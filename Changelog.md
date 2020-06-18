@@ -15,6 +15,7 @@
 * [1.20.0] New: Shift + Home is now a shortcut to go to calculation (or the first app)
 * [1.20.0] New: Omega supports RGB files without alpha channels.
 * [1.20.0] New: Add root and log settings
+* [1.20.0] New: `\` shortcut (with `ALPHA`+`x10^x`) and `@` shortcut (with `ALPHA`+`ANS`) #350
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
 * [1.20.0] Change: Added Freedom Units, disabled the Freedom to SI conversion because of unwanted conversion
