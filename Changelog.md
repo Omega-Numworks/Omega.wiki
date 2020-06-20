@@ -3,17 +3,16 @@
 
 ### Omega 1.20 `BETA`
 
-* [1.20.0] New: Omega App (contributors, version, Discord, website)
 * [1.20.0] New: Added 67 constants
 * [1.20.0] New: New units
 * [1.20.0] New: 3DS Simulator
 * [1.20.0] New: Physics constants are now using the Epsilon units
 * [1.20.0] New: Added message when the compilation starts
-* [1.20.0] New: Display the scripts size
-* [1.20.0] New: Compact display mode enabled by default
 * [1.20.0] New: Undef is hidden during symbolic calculation
+* [1.20.0] New: Display the scripts size
+* ~~[1.20.0] New: Compact display mode enabled by default~~ Compact display now available on Epsilon
 * [1.20.0] New: Shift + Home is now a shortcut to go to calculation (or the first app)
-* [1.20.0] New: Omega supports RGB files without alpha channels.
+* [1.20.0] New: Support for RGB files without alpha channel.
 * [1.20.0] New: Add root and log settings
 * [1.20.0] New: `\` shortcut (with `ALPHA`+`x10^x`) and `@` shortcut (with `ALPHA`+`ANS`)
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
