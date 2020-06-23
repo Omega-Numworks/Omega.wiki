@@ -15,6 +15,7 @@
 * [1.20.0] New: Support for RGB files without alpha channel.
 * [1.20.0] New: Add root and log settings
 * [1.20.0] New: `\` shortcut (with `ALPHA`+`x10^x`) and `@` shortcut (with `ALPHA`+`ANS`)
+* [1.20.0] New: Docker!
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
 * [1.20.0] Change: Added Freedom Units, disabled the Freedom to SI conversion because of unwanted conversion
