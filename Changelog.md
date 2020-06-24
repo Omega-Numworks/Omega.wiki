@@ -10,6 +10,7 @@
 * [1.20.0] New: Added message when the compilation starts
 * [1.20.0] New: Undef is hidden during symbolic calculation
 * [1.20.0] New: Display the scripts size
+* [1.20.0] New: Community themes: Download a community theme with `THEME_REPO=git-url` and `THEME_NAME=theme_name`.
 * ~~[1.20.0] New: Compact display mode enabled by default~~ Compact display now available on Epsilon
 * [1.20.0] New: Shift + Home is now a shortcut to go to calculation (or the first app)
 * [1.20.0] New: Support for RGB files without alpha channel.
