@@ -20,6 +20,7 @@
 * [1.20.0] New: Web simulator background
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
+* [1.20.0] Fix: `ALPHA lock`+`arrow`
 
 
 </details>
