@@ -3,6 +3,7 @@
 
 ### Omega 1.20 `BETA`
 
+* [1.20.0] Update: Updated to Epsilon 14.4.1!
 * [1.20.0] New: Added 67 constants
 * [1.20.0] New: New units
 * [1.20.0] New: 3DS Simulator
