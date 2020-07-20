@@ -1,12 +1,18 @@
 <details>
 <summary>Click here to see the changelog of Omega 1.20 (beta)</summary>
 
+
+
+
+</details>
+
 ### Omega 1.20 `BETA`
 
 * [1.20.0] Update: Updated to Epsilon 14.4.1!
 * [1.20.0] New: Added 67 constants
 * [1.20.0] New: New units
 * [1.20.0] New: 3DS Simulator
+* [1.20.0] new: External apps are displayed on the Home Screen
 * [1.20.0] New: Python: `open` method (and derivatives)
 * [1.20.0] New: Physics constants are now using the Epsilon units
 * [1.20.0] New: Added message when the compilation starts
@@ -23,9 +29,6 @@
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
 * [1.20.0] Fix: `ALPHA lock`+`arrow`
-
-
-</details>
 
 ---
 
