@@ -1,12 +1,9 @@
-<details>
-<summary>Click here to see the changelog of Omega 1.20 (beta)</summary>
+<!--<details>
+<summary>Click here to see the changelog of Omega 1.21 (beta)</summary>
 
+</details>-->
 
-
-
-</details>
-
-### Omega 1.20 `BETA`
+### Omega 1.20 `LATEST RELEASE`
 
 * [1.20.0] Update: Updated to Epsilon 14.4.1!
 * [1.20.0] New: Added 67 constants
@@ -32,7 +29,7 @@
 
 ---
 
-### Omega 1.19.x `LATEST RELEASE`
+### Omega 1.19.x
 * [1.19.0] Update: Updated to Epsilon 13 (bêta)!
 * [1.19.0] New: Omega Icons!
 * ~~[1.19.0] New: Option for font size for Python (will be soon reverted, since Epsilon decided to implement it too)~~ Done on Epsilon
