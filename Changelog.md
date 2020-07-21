@@ -26,6 +26,9 @@
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
 * [1.20.0] Fix: `ALPHA lock`+`arrow`
+* [1.20.1] Fix crash on append on new file
+* [1.20.1] Change color of fractal in `mandelbrot.py`
+* [1.20.1] Python `os` module (`uname`, `listdir`, `remove`, `rename`)
 
 ---
 
