@@ -31,6 +31,7 @@
 * [1.20.1] Python `os` module (`uname`, `listdir`, `remove`, `rename`)
 * [1.20.2] New: Document os
 * [1.20.2] Change: Clean useless files in os
+* [1.20.2] New: `\ @ Ω µ` on the simulator keys
 <!-- * [1.20.2] New: Persistent Simulator storage -->
 
 ---
