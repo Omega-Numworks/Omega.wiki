@@ -29,6 +29,9 @@
 * [1.20.1] Fix crash on append on new file
 * [1.20.1] Change color of fractal in `mandelbrot.py`
 * [1.20.1] Python `os` module (`uname`, `listdir`, `remove`, `rename`)
+* [1.20.2] New: Persistent Simulator storage
+* [1.20.2] New: Document os
+* [1.20.2] Change: Clean useless files in os
 
 ---
 
