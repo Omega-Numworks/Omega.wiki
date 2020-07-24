@@ -10,14 +10,10 @@ git clone --recurse-submodules --branch omega-hotfix https://github.com/Omega-Nu
 git clone --recurse-submodules --branch omega-dev https://github.com/Omega-Numworks/Omega.git
 ```
 
-## Versions
-
-Please do **not** increment the version of `EPSILON_CUSTOM_VERSION` in the file `build/config.mak`. It will be made during the merge of your pull requests.
-
 ## Update submodules
 
 ```
-git submodule update --remote --merge
+git submodule update --remote
 ```
 
 Note: Do this only if you know what you're doing
