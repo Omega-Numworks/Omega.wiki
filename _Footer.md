@@ -1,1 +1,1 @@
-<img height=140 src="https://github.com/Omega-Numworks/Omega-Design/blob/master/Omega-Signature.png" />
+<img height=80 src="https://github.com/Omega-Numworks/Omega-Design/blob/master/Omega-Signature.png" />
