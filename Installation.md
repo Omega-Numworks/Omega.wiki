@@ -1,4 +1,10 @@
-![Up-to-date](https://img.shields.io/badge/Omega%20version-Latest-green?style=for-the-badge&logo=git)
+### Automatic
+
+You can install Omega automatically on our website [here](https://getomega.web.app/) in the "install" page.
+
+<a href="https://getomega.web.app"><p align="center"><img alt="Omega Banner Discord" src="https://user-images.githubusercontent.com/12123721/86352956-e9000480-bc66-11ea-82b7-79fd7e56fa27.png" /></p></a>
+
+### Manual
 
 First of all, follow **step 1** [here](https://www.numworks.com/resources/engineering/software/build/). Then:
 
@@ -87,10 +93,6 @@ Also, you can change the number of processes that run in parallel during the bui
 
 </details>
 
-
-
-
-
 <details>
   <summary><b>3DS Simulator</b></summary>
   
@@ -107,3 +109,8 @@ You can then put epsilon.3dsx on a SD card to run it from the HBC or use 3dslink
 ```
 
 </details>
+
+If you need help, you can join our Discord server here : https://discord.gg/X2TWhh9
+
+<a href="https://discord.gg/X2TWhh9"><p align="center"><img alt="Omega Banner Discord" src="https://user-images.githubusercontent.com/12123721/86287349-54ef5800-bbe8-11ea-80c1-34eb1f93eebd.png" /></p></a>
+---
