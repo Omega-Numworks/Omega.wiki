@@ -65,7 +65,7 @@
 * [1.19.1] Update: Epsilon updated (especially `Allow interruption of infinite print loops`)
 * [1.19.1] Change: Free 1776 bytes of heap
 * [1.19.1] Change: Disable the LED choice
-* [1.19.1] Change: In the Python app, <kbd>alpha</kbd> + <kbd>up</kbd> leads to the beginning of the script and `alpha+down` allows you to jump to the end. Same for <kbd>alpha</kbd> + <kbd>left</kbd> and <kbd>alpha</kbd> + <kbd>right</kbd>. Before, it was with the <kbd>shift</kbd> key, but it's now used to select the text.
+* [1.19.1] Change: In the Python app, <kbd>alpha</kbd> + <kbd>up</kbd> leads to the beginning of the script and <kbd>alpha</kbd> + <kbd>down</kbd> allows you to jump to the end. Same for <kbd>alpha</kbd> + <kbd>left</kbd> and <kbd>alpha</kbd> + <kbd>right</kbd>. Before, it was with the <kbd>shift</kbd> key, but it's now used to select the text.
 * [1.19.1] Fixed: Some problems with the Compact Display
 * [1.19.1] Fixed: Some Hungarian translations
 * [1.19.1] Fixed: Crash while compiling the official software
