@@ -20,12 +20,12 @@
 * [1.20.0] New: Shift + Home is now a shortcut to go to calculation (or the first app)
 * [1.20.0] New: Support for RGB files without alpha channel.
 * [1.20.0] New: Add root and log settings
-* [1.20.0] New: `\` shortcut (with `ALPHA`+`x10^x`), `@` shortcut (with `ALPHA`+`ANS`), `µ` and `Ω`
+* [1.20.0] New: `\` shortcut (with <kbd>ALPHA</kbd> + <kbd>x10^x</kbd>), `@` shortcut (with <kbd>ALPHA</kbd> + <kbd>ANS</kbd>), `µ` and `Ω`
 * [1.20.0] New: Docker!
 * [1.20.0] New: Web simulator background
 * [1.20.0] Change: Result display setting is now displayed in "Math settings"
 * [1.20.0] Change: Simulators are renamed (Epsilon -> Omega)
-* [1.20.0] Fix: `ALPHA lock`+`arrow`
+* [1.20.0] Fix: <kbd>ALPHA lock</kbd> + <kbd>arrow</kbd>
 * [1.20.1] Fix crash on append on new file
 * [1.20.1] Change color of fractal in `mandelbrot.py`
 * [1.20.1] Python `os` module (`uname`, `listdir`, `remove`, `rename`)
@@ -45,7 +45,7 @@
 * [1.19.0] New: In the Python app, there is a new option to duplicate a script
 * [1.19.0] New: Red, purple and orange color choices for the LED
 * [1.19.0] New: Url to install apps + infos about External available in the app
-* ~~[1.19.0] New: In the Python app, `shift+up` leads to the beginning of the script and `shift+down` allows you to jump to the end.~~ Not working. Fixed in 1.19.1
+* ~~[1.19.0] New: In the Python app, <kbd>shift</kbd> + <kbd>up</kbd> leads to the beginning of the script and <kbd>shift</kbd> + <kbd>down</kbd> allows you to jump to the end.~~ Not working. Fixed in 1.19.1
 * [1.19.0] New: RAM usage in the settings
 * [1.19.0] New: External is removed of n0100 and the web simulator.
 * [1.19.0] New: Code-side system to check if an app is available in a specific exam mode (`NoExaminationLevel`, `BasicExaminationLevel` and `StrictExaminationLevel`)
@@ -59,13 +59,13 @@
 * [1.19.0] Fixed: Remove static buffers
 * [1.19.0] Fixed: "Activate exam mode" button stayed highlighted
 * [1.19.0] Fixed: The Onboarding logo is now better
-* [1.19.0] Fixed: `Shift + ÷` displays "%" instead of nothing
+* [1.19.0] Fixed: <kbd>Shift</kbd> + <kbd>÷</kbd> displays `%` instead of nothing
 * [1.19.0] Fixed: In French, the description of "monotonic function" is fixed
 * ~~[1.19.0] Fixed: Some problems with alpha(lock)+backspace~~ Feature done on Epsilon
 * [1.19.1] Update: Epsilon updated (especially `Allow interruption of infinite print loops`)
 * [1.19.1] Change: Free 1776 bytes of heap
 * [1.19.1] Change: Disable the LED choice
-* [1.19.1] Change: In the Python app, `alpha+up` leads to the beginning of the script and `alpha+down` allows you to jump to the end. Same for `alpha+left` and `alpha+right`. Before, it was with the `shift` key, but it's now used to select the text.
+* [1.19.1] Change: In the Python app, <kbd>alpha</kbd> + <kbd>up</kbd> leads to the beginning of the script and `alpha+down` allows you to jump to the end. Same for <kbd>alpha</kbd> + <kbd>left</kbd> and <kbd>alpha</kbd> + <kbd>right</kbd>. Before, it was with the <kbd>shift</kbd> key, but it's now used to select the text.
 * [1.19.1] Fixed: Some problems with the Compact Display
 * [1.19.1] Fixed: Some Hungarian translations
 * [1.19.1] Fixed: Crash while compiling the official software
@@ -78,8 +78,8 @@
 ### Omega 1.18.x
 * [1.18.0] New: Theming engine with a Dark Theme of Omega 😱 Usage: `OMEGA_THEME=name_of_the_theme`
 * [1.18.0] New: MicroPython version is now displayed in the settings
-* [1.18.0] New: Shift + "+/-" increase/decrease the brightness
-* [1.18.0] New: Shift + "(" writes "()"
+* [1.18.0] New: <kbd>shift</kbd> + <kbd>+/-</kbd> increase/decrease the brightness
+* [1.18.0] New: <kbd>shift</kbd> + <kbd>(</kbd> writes `()`
 * [1.18.0] New: Exam mode: you can now choose between 3 modes: "standard", "no symbolic" and "Dutch"
 * [1.18.0] New: Symbolic calculation indicator displayed in the toolbar
 * ~~[1.18.0] New: Keep backspace operation in alpha lock mode~~ Done on Epsilon
@@ -96,7 +96,7 @@
 * [1.18.2] Removed: Telemetry in the android app
 * [1.18.2] New: Omega icon in the android app
 * [1.18.2] Change: changed app id in the android app
-* [1.18.3] Fix: Shift- no longer writes "\\"
+* [1.18.3] Fix: <kbd>shift</kbd> + <kbd>-</kbd> no longer writes `\\`
 * [1.18.4] Fix: Crash with e^(i*pi) or cos(0)
 * [1.18.5] New: Red LED in exam mode
 
