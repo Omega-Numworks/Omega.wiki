@@ -9,7 +9,7 @@
 * [1.20.0] New: Added 67 constants
 * [1.20.0] New: New units
 * [1.20.0] New: 3DS Simulator
-* [1.20.0] new: External apps are displayed on the Home Screen
+* [1.20.0] New: External apps are displayed on the Home Screen
 * [1.20.0] New: Python: `open` method (and derivatives)
 * [1.20.0] New: Physics constants are now using the Epsilon units
 * [1.20.0] New: Added message when the compilation starts
