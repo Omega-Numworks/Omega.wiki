@@ -33,6 +33,9 @@
 * [1.20.2] Change: Clean useless files in os
 * [1.20.2] New: `\ @ Ω µ` on the simulator keys
 * [1.20.2] New: Persistent Simulator storage
+* [1.20.3] Change: Constants based on the CODATA 2018
+* [1.20.3] Change: Visual keyboard only change state on keydown
+* [1.20.3] Change: `USERNAME` to `OMEGA_USERNAME`
 
 ---
 
