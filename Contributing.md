@@ -20,6 +20,8 @@ Note: Do this only if you know what you're doing
 
 ## A badge for [TIPlanet](https://tiplanet.org/)
 
+### Classic
+
 In profile > Edit signature, paste this:
 
 ```
@@ -27,3 +29,11 @@ In profile > Edit signature, paste this:
 ```
 
 ![Badge](https://github.com/Omega-Numworks/Omega-Design/raw/master/Omega-Signature.png)
+
+### Alternative
+
+```
+[url=https://github.com/Omega-Numworks/Omega][imagewidth=550]https://github.com/Omega-Numworks/Omega-Design/raw/master/Omega-Signature-.png[/imagewidth][/url]
+```
+
+![Badge](https://github.com/Omega-Numworks/Omega-Design/raw/master/Omega-Signature-.png)
