@@ -1,7 +1,10 @@
-<!--<details>
+<details>
 <summary>Click here to see the changelog of Omega 1.21 (beta)</summary>
 
-</details>-->
+* [1.21.0] New: Real-time clock
+* [1.21.0] Change: Doxygen with an Omega theme
+
+</details>
 
 ### Omega 1.20 `LATEST RELEASE`
 
