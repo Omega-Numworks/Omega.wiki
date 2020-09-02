@@ -1,3 +1,9 @@
+## Branches
+
+* `omega-master` : stable releases
+* `omega-dev` : beta releases
+* `omega-hotfix` : developers only, branch to fix issues
+
 ## Download
 
 - To **fix issues in an emergency**
