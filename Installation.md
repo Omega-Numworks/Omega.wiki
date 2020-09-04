@@ -11,7 +11,7 @@ First of all, follow **step 1** [here](https://www.numworks.com/resources/engine
 <details>
   <summary><b>Model n0100</b></summary>
 
-```
+```bash
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
 git checkout omega-master
@@ -28,7 +28,7 @@ Also, you can change the number of processes that run in parallel during the bui
 <details>
   <summary><b>Model n0110</b></summary>
 
-```
+```bash
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
 git checkout omega-master
@@ -47,7 +47,7 @@ Also, you can change the number of processes that run in parallel during the bui
   
 These can be used to distribute Omega (so that it can be flashed by anyone with [Webdfu_Numworks](https://ti-planet.github.io/webdfu_numworks/)).
 
-```
+```bash
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
 git checkout omega-master
@@ -68,7 +68,7 @@ Also, you can change the number of processes that run in parallel during the bui
   
 First, install emsdk :
 
-```
+```bash
 git clone https://github.com/emscripten-core/emsdk.git
 cd emsdk
 ./emsdk install latest-fastcomp
@@ -78,7 +78,7 @@ source emsdk_env.sh
 
 Then, compile Omega :
 
-```
+```bash
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
 git checkout omega-master
@@ -97,14 +97,14 @@ Also, you can change the number of processes that run in parallel during the bui
   <summary><b>3DS Simulator</b></summary>
   
 You need devkitPro and devkitARM installed and in your path (instructions [here](https://devkitpro.org/wiki/Getting_Started))
-```
+```bash
 git clone --recursive https://github.com/Omega-Numworks/Omega.git
 cd Omega
 git checkout --recursive omega-dev
 make PLATFORM=simulator TARGET=3ds -j
 ```
 You can then put epsilon.3dsx on a SD card to run it from the HBC or use 3dslink to launch it over the network:
-```
+```bash
 3dslink output/release/simulator/3ds/epsilon.3dsx -a <3DS' IP ADDRESS>
 ```
 
