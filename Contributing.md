@@ -2,7 +2,7 @@
 
 * `omega-master` : stable releases
 * `omega-dev` : beta releases
-* `omega-hotfix` : developers only, branch to fix issues
+* `omega-hotfix` : branch to fix issues (merged in `omega-master` + `omega-dev`)
 
 ## Download
 
