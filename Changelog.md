@@ -5,6 +5,7 @@
 * [1.21.0] Change: Chrome Popup: workshop.numworks.com to getomega.dev
 * [1.21.0] Change: Doxygen with an Omega theme
 * [1.21.0] Change: Merge omega-themes submodule in the main repository
+* [1.21.0] Improved Spanish translations
 
 </details>
 
