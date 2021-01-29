@@ -12,7 +12,7 @@
 * [1.21.0] Improved Spanish translations
 * [1.21.0] Fix: Fixed append implementation
 
-### Omega 1.20 `LATEST RELEASE`
+### Omega 1.20 `STABLE RELEASE`
 
 * [1.20.0] Update: Updated to Epsilon 14.4.1!
 * [1.20.0] New: Added 67 constants
