@@ -1,5 +1,8 @@
-<details>
-<summary>Click here to see the changelog of Omega 1.21 (beta)</summary>
+<!--<details>
+<summary></summary>
+</details>-->
+
+### Omega 1.21 Public Beta 1Click here to see the changelog of Omega 1.21 (beta)</summary>
 
 * [1.21.0] Update: Epsilon updated to Epsilon 15.3.1!
 * [1.21.0] New: Real-time clock
@@ -7,9 +10,7 @@
 * [1.21.0] Change: Doxygen with an Omega theme
 * [1.21.0] Change: Merge omega-themes submodule in the main repository
 * [1.21.0] Improved Spanish translations
-* [1.21.0] Fixed append implementation
-
-</details>
+* [1.21.0] Fix: Fixed append implementation
 
 ### Omega 1.20 `LATEST RELEASE`
 
