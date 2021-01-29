@@ -2,7 +2,7 @@
 <summary>Click here to see the changelog of Omega 1.21 (beta)</summary>
 </details>-->
 
-### Omega 1.21 Public Beta 1
+### Omega 1.21 `BETA RELEASE`
 
 * [1.21.0] Update: Epsilon updated to Epsilon 15.3.1!
 * [1.21.0] New: Real-time clock
