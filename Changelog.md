@@ -11,6 +11,8 @@
 * [1.21.0] Change: Merge omega-themes submodule in the main repository
 * [1.21.0] Improved Spanish translations
 * [1.21.0] Fix: Fixed append implementation
+* [1.21.0] Throw an error when user is missing apps
+* [1.21.0] Fix: homescreen selection with uncompleted row
 
 ### Omega 1.20 `STABLE RELEASE`
 
