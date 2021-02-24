@@ -6,12 +6,13 @@
 
 * [1.21.0] Update: Epsilon updated to Epsilon 15.3.1!
 * [1.21.0] New: Real-time clock
+* [1.21.0] New: Icon for the Windows and macOS simulators
+* [1.21.0] New: Throw an error when the user is missing apps
 * [1.21.0] Change: Chrome Popup: workshop.numworks.com to getomega.dev
 * [1.21.0] Change: Doxygen with an Omega theme
 * [1.21.0] Change: Merge omega-themes submodule in the main repository
 * [1.21.0] Improved Spanish translations
 * [1.21.0] Fix: Fixed append implementation
-* [1.21.0] Throw an error when user is missing apps
 * [1.21.0] Fix: homescreen selection with uncompleted row
 
 ### Omega 1.20 `STABLE RELEASE`
