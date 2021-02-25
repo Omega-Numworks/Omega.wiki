@@ -15,6 +15,8 @@
 * [1.21.0] Fix: Fixed append implementation
 * [1.21.0] Fix: homescreen selection with uncompleted row
 
+---
+
 ### Omega 1.20
 
 * [1.20.0] Update: Updated to Epsilon 14.4.1!
