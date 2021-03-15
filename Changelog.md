@@ -2,7 +2,24 @@
 <summary>Click here to see the changelog of Omega 1.21 (beta)</summary>
 </details>-->
 
-### Omega 1.21 `STABLE RELEASE`
+### Omega 1.22 `STABLE RELEASE`
+* [1.22.0] New: Atomic: the periodic table app has been completely rewritten.
+* [1.22.0] Update: Colors of the periodic table app has been reworked
+* [1.22.0] New: kmat(x,y,z) function, generates a constant matrix of size x*y containing z
+* [1.22.0] New: Support of ' for derivatives. Writing f(x)' replaces it with diff(f(x), x, x)
+* [1.22.0] New: You can add your username in the settings, from the web installer
+* [1.22.0] New: Key list in the ion module's toolbox have been replaced by a key selector
+* [1.22.0] New: Apps shortcuts, press Shift+7 to go to calculation, Shift+8 to go to RPN, etc
+* [1.22.0] Fix: Rendering issues with external icons
+* [1.22.0] New: Pressing x10^ key adds ans before it on empty text cells
+* [1.22.0] New: Added font size choice in kandinsky.draw_string
+* [1.22.0] Fix: Python now works when building with DEBUG=1
+* [1.22.0] Update: Credits have been updated to include new contributors and new beta testers
+* [1.22.0] Fix: Simulator now transforms CRLF to CR when pasting
+* [1.22.0] Fix: Android JNI Crash is now fixed in the source code
+* [1.22.0] Fix: Fixed simulator argument detection
+
+### Omega 1.21
 
 * [1.21.0] Update: Epsilon updated to Epsilon 15.3.1!
 * [1.21.0] New: Real-time clock
