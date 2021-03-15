@@ -19,6 +19,8 @@
 * [1.22.0] Fix: Android JNI Crash is now fixed in the source code
 * [1.22.0] Fix: Fixed simulator argument detection
 
+---
+
 ### Omega 1.21
 
 * [1.21.0] Update: Epsilon updated to Epsilon 15.3.1!
