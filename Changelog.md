@@ -1,5 +1,5 @@
 <!--<details>
-<summary>Click here to see the changelog of Omega 1.21 (beta)</summary>
+<summary>Click here to see the changelog of Omega 1.23 (dev branch)</summary>
 </details>-->
 
 ### Omega 1.22 `STABLE RELEASE`
@@ -18,6 +18,7 @@
 * [1.22.0] Fix: Simulator now transforms CRLF to CR when pasting
 * [1.22.0] Fix: Android JNI Crash is now fixed in the source code
 * [1.22.0] Fix: Fixed simulator argument detection
+<!-- [1.22.1] Change: Omega Atomic: dark theme support -->
 
 ---
 
