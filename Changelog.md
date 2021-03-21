@@ -18,7 +18,7 @@
 * [1.22.0] Fix: Simulator now transforms CRLF to CR when pasting
 * [1.22.0] Fix: Android JNI Crash is now fixed in the source code
 * [1.22.0] Fix: Fixed simulator argument detection
-* [1.22.1] Change: Omega Atomic: dark theme support
+* [1.22.1] Change: Atomic: dark theme support
 * [1.22.1] Fix: Setting username in installer now works
 * [1.22.1] Fix: Atomic: Fixed copying data, exceptions in EC and copper and iron in french translation
 
