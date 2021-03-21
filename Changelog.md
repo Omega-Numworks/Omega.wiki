@@ -2,8 +2,10 @@
 <summary>Click here to see the changelog of Omega 1.23 (dev branch)</summary>
 </details>-->
 
-### Omega 1.22 `STABLE RELEASE`
-* [1.22.0] New: Atomic: the periodic table app has been completely rewritten.
+### Omega 1.22 `STABLE RELEASE
+* [1.22.1] Fix: Setting username in installer now works
+* [1.22.1] Fix: Atomic: Fixed copying data, exceptions in EC and copper and iron in french translation
+* [1.22.0] New: Atomic: the periodic table app has been completely rewritten
 * [1.22.0] Update: Colors of the periodic table app has been reworked
 * [1.22.0] New: kmat(x,y,z) function, generates a constant matrix of size x*y containing z
 * [1.22.0] New: Support of ' for derivatives. Writing f(x)' replaces it with diff(f(x), x, x)
