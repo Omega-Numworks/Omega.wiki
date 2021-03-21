@@ -3,8 +3,6 @@
 </details>-->
 
 ### Omega 1.22 `STABLE RELEASE
-* [1.22.1] Fix: Setting username in installer now works
-* [1.22.1] Fix: Atomic: Fixed copying data, exceptions in EC and copper and iron in french translation
 * [1.22.0] New: Atomic: the periodic table app has been completely rewritten
 * [1.22.0] Update: Colors of the periodic table app has been reworked
 * [1.22.0] New: kmat(x,y,z) function, generates a constant matrix of size x*y containing z
@@ -20,7 +18,9 @@
 * [1.22.0] Fix: Simulator now transforms CRLF to CR when pasting
 * [1.22.0] Fix: Android JNI Crash is now fixed in the source code
 * [1.22.0] Fix: Fixed simulator argument detection
-<!-- [1.22.1] Change: Omega Atomic: dark theme support -->
+* [1.22.1] Change: Omega Atomic: dark theme support
+* [1.22.1] Fix: Setting username in installer now works
+* [1.22.1] Fix: Atomic: Fixed copying data, exceptions in EC and copper and iron in french translation
 
 ---
 
