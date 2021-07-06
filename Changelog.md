@@ -10,6 +10,8 @@
 * [1.23.0] Fix: Fixed the German translations
 * [1.23.0] New: Support for wallpapers on N0110
 
+---
+
 ### Omega 1.22 `STABLE RELEASE`
 * [1.22.0] New: Atomic: the periodic table app has been completely rewritten
 * [1.22.0] Update: Colors of the periodic table app has been reworked
