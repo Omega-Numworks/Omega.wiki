@@ -2,6 +2,14 @@
 <summary>Click here to see the changelog of Omega 1.23 (dev branch)</summary>
 </details>-->
 
+### Omega 1.23 `DEV`
+* [1.23.0] Update: Epsilon updated to Epsilon 15.5.0!
+* [1.23.0] Fix: Fixed apps/localization theme palette
+* [1.23.0] Fix: Fix issue with toolboxIonKeys in unit tests
+* [1.23.0] New: Added a way to get the username in python
+* [1.23.0] Fix: Fixed the German translations
+* [1.23.0] New: Support for wallpapers on N0110
+
 ### Omega 1.22 `STABLE RELEASE`
 * [1.22.0] New: Atomic: the periodic table app has been completely rewritten
 * [1.22.0] Update: Colors of the periodic table app has been reworked
